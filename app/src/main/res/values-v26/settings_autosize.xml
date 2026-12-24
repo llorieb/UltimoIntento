@@ -1,0 +1,8 @@
+<resources>
+    <style name="SettingsRadioBase" parent="Widget.AppCompat.CompoundButton.RadioButton">
+        <item name="android:autoSizeTextType">uniform</item>
+        <item name="android:autoSizeMinTextSize">10sp</item>
+        <item name="android:autoSizeMaxTextSize">14sp</item>
+        <item name="android:autoSizeStepGranularity">1sp</item>
+    </style>
+</resources>

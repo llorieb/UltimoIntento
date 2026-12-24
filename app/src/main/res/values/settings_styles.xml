@@ -1,0 +1,38 @@
+<resources>
+    <style name="SettingsRadioBase" parent="Widget.AppCompat.CompoundButton.RadioButton" />
+    <style name="SettingsHeading">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_marginBottom">6dp</item>
+        <item name="android:textColor">#14345D</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="SettingsChoice" parent="SettingsRadioBase">
+        <item name="android:button">@null</item>
+        <item name="buttonCompat">@null</item>
+        <item name="android:background">@drawable/setting_segment</item>
+        <item name="android:layout_width">0dp</item>
+        <item name="android:layout_height">wrap_content</item>
+        <item name="android:layout_weight">1</item>
+        <item name="android:layout_marginStart">1dp</item>
+        <item name="android:layout_marginEnd">1dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:minHeight">48dp</item>
+        <item name="android:minWidth">0dp</item>
+        <item name="android:padding">2dp</item>
+        <item name="android:textColor">@color/settings_text</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">13sp</item>
+        <item name="android:maxLines">1</item>
+
+    </style>
+    <style name="CategoryChoice" parent="SettingsChoice">
+        <item name="android:layout_weight">0</item>
+        <item name="android:background">@drawable/category_tile</item>
+        <item name="android:foreground">@drawable/category_badge</item>
+        <item name="android:drawablePadding">3dp</item>
+        <item name="android:textColor">#14263E</item>
+        <item name="android:maxLines">2</item>
+    </style>
+</resources>

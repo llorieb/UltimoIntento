@@ -1,0 +1,1958 @@
+# id	category	locale	text	aliases
+# Bilingual corpus. English is the universal fallback; Spanish is used for es locales.
+country_001	countries	es	AFGANISTÁN	
+country_002	countries	es	ALBANIA	
+country_003	countries	es	ALEMANIA	
+country_004	countries	es	ANDORRA	
+country_005	countries	es	ANGOLA	
+country_006	countries	es	ANTIGUA Y BARBUDA	
+country_007	countries	es	ARABIA SAUDITA	
+country_008	countries	es	ARGELIA	
+country_009	countries	es	ARGENTINA	
+country_010	countries	es	ARMENIA	
+country_011	countries	es	AUSTRALIA	
+country_012	countries	es	AUSTRIA	
+country_013	countries	es	AZERBAIYÁN	
+country_014	countries	es	BAHAMAS	
+country_015	countries	es	BANGLADÉS	
+country_016	countries	es	BARBADOS	
+country_017	countries	es	BARÉIN	
+country_018	countries	es	BÉLGICA	
+country_019	countries	es	BELICE	
+country_020	countries	es	BENÍN	
+country_021	countries	es	BIELORRUSIA	
+country_022	countries	es	BOLIVIA	
+country_023	countries	es	BOSNIA Y HERZEGOVINA	
+country_024	countries	es	BOTSUANA	
+country_025	countries	es	BRASIL	
+country_026	countries	es	BRUNÉI	
+country_027	countries	es	BULGARIA	
+country_028	countries	es	BURKINA FASO	
+country_029	countries	es	BURUNDI	
+country_030	countries	es	BUTÁN	
+country_031	countries	es	CABO VERDE	
+country_032	countries	es	CAMBOYA	
+country_033	countries	es	CAMERÚN	
+country_034	countries	es	CANADÁ	
+country_035	countries	es	CATAR	
+country_036	countries	es	CHAD	
+country_037	countries	es	CHILE	
+country_038	countries	es	CHINA	
+country_039	countries	es	CHIPRE	
+country_040	countries	es	COLOMBIA	
+country_041	countries	es	COMORAS	
+country_042	countries	es	COREA DEL NORTE	
+country_043	countries	es	COREA DEL SUR	
+country_044	countries	es	COSTA DE MARFIL	
+country_045	countries	es	COSTA RICA	
+country_046	countries	es	CROACIA	
+country_047	countries	es	CUBA	
+country_048	countries	es	DINAMARCA	
+country_049	countries	es	DOMINICA	
+country_050	countries	es	ECUADOR	
+country_051	countries	es	EGIPTO	
+country_052	countries	es	EL SALVADOR	
+country_053	countries	es	EMIRATOS ÁRABES UNIDOS	
+country_054	countries	es	ERITREA	
+country_055	countries	es	ESLOVAQUIA	
+country_056	countries	es	ESLOVENIA	
+country_057	countries	es	ESPAÑA	
+country_058	countries	es	ESTADOS UNIDOS	
+country_059	countries	es	ESTONIA	
+country_060	countries	es	ESUATINI	
+country_061	countries	es	ETIOPÍA	
+country_062	countries	es	FILIPINAS	
+country_063	countries	es	FINLANDIA	
+country_064	countries	es	FIYI	
+country_065	countries	es	FRANCIA	
+country_066	countries	es	GABÓN	
+country_067	countries	es	GAMBIA	
+country_068	countries	es	GEORGIA	
+country_069	countries	es	GHANA	
+country_070	countries	es	GRANADA	
+country_071	countries	es	GRECIA	
+country_072	countries	es	GUATEMALA	
+country_073	countries	es	GUINEA	
+country_074	countries	es	GUINEA BISÁU	
+country_075	countries	es	GUINEA ECUATORIAL	
+country_076	countries	es	GUYANA	
+country_077	countries	es	HAITÍ	
+country_078	countries	es	HONDURAS	
+country_079	countries	es	HUNGRÍA	
+country_080	countries	es	INDIA	
+country_081	countries	es	INDONESIA	
+country_082	countries	es	IRAK	
+country_083	countries	es	IRÁN	
+country_084	countries	es	IRLANDA	
+country_085	countries	es	ISLANDIA	
+country_086	countries	es	ISLAS MARSHALL	
+country_087	countries	es	ISLAS SALOMÓN	
+country_088	countries	es	ISRAEL	
+country_089	countries	es	ITALIA	
+country_090	countries	es	JAMAICA	
+country_091	countries	es	JAPÓN	
+country_092	countries	es	JORDANIA	
+country_093	countries	es	KAZAJISTÁN	
+country_094	countries	es	KENIA	
+country_095	countries	es	KIRGUISTÁN	
+country_096	countries	es	KIRIBATI	
+country_097	countries	es	KUWAIT	
+country_098	countries	es	LAOS	
+country_099	countries	es	LESOTO	
+country_100	countries	es	LETONIA	
+country_101	countries	es	LÍBANO	
+country_102	countries	es	LIBERIA	
+country_103	countries	es	LIBIA	
+country_104	countries	es	LIECHTENSTEIN	
+country_105	countries	es	LITUANIA	
+country_106	countries	es	LUXEMBURGO	
+country_107	countries	es	MACEDONIA DEL NORTE	
+country_108	countries	es	MADAGASCAR	
+country_109	countries	es	MALASIA	
+country_110	countries	es	MALAUI	
+country_111	countries	es	MALDIVAS	
+country_112	countries	es	MALÍ	
+country_113	countries	es	MALTA	
+country_114	countries	es	MARRUECOS	
+country_115	countries	es	MAURICIO	
+country_116	countries	es	MAURITANIA	
+country_117	countries	es	MÉXICO	
+country_118	countries	es	MICRONESIA	
+country_119	countries	es	MOLDAVIA	
+country_120	countries	es	MÓNACO	
+country_121	countries	es	MONGOLIA	
+country_122	countries	es	MONTENEGRO	
+country_123	countries	es	MOZAMBIQUE	
+country_124	countries	es	MYANMAR	
+country_125	countries	es	NAMIBIA	
+country_126	countries	es	NAURU	
+country_127	countries	es	NEPAL	
+country_128	countries	es	NICARAGUA	
+country_129	countries	es	NÍGER	
+country_130	countries	es	NIGERIA	
+country_131	countries	es	NORUEGA	
+country_132	countries	es	NUEVA ZELANDA	
+country_133	countries	es	OMÁN	
+country_134	countries	es	PAÍSES BAJOS	
+country_135	countries	es	PAKISTÁN	
+country_136	countries	es	PALAOS	
+country_137	countries	es	PALESTINA	
+country_138	countries	es	PANAMÁ	
+country_139	countries	es	PAPÚA NUEVA GUINEA	
+country_140	countries	es	PARAGUAY	
+country_141	countries	es	PERÚ	
+country_142	countries	es	POLONIA	
+country_143	countries	es	PORTUGAL	
+country_144	countries	es	REINO UNIDO	
+country_145	countries	es	REPÚBLICA CENTROAFRICANA	
+country_146	countries	es	REPÚBLICA DEL CONGO	
+country_147	countries	es	CONGO DEMOCRÁTICO	
+country_148	countries	es	REPÚBLICA DOMINICANA	
+country_149	countries	es	RUANDA	
+country_150	countries	es	RUMANIA	
+country_151	countries	es	RUSIA	
+country_152	countries	es	SAMOA	
+country_153	countries	es	SAN CRISTÓBAL Y NIEVES	
+country_154	countries	es	SAN MARINO	
+country_155	countries	es	SAN VICENTE Y LAS GRANADINAS	
+country_156	countries	es	SANTA LUCÍA	
+country_157	countries	es	SANTO TOMÉ Y PRÍNCIPE	
+country_158	countries	es	SENEGAL	
+country_159	countries	es	SERBIA	
+country_160	countries	es	SEYCHELLES	
+country_161	countries	es	SIERRA LEONA	
+country_162	countries	es	SINGAPUR	
+country_163	countries	es	SIRIA	
+country_164	countries	es	SOMALIA	
+country_165	countries	es	SRI LANKA	
+country_166	countries	es	SUDÁFRICA	
+country_167	countries	es	SUDÁN	
+country_168	countries	es	SUDÁN DEL SUR	
+country_169	countries	es	SUECIA	
+country_170	countries	es	SUIZA	
+country_171	countries	es	SURINAM	
+country_172	countries	es	TAILANDIA	
+country_173	countries	es	TANZANIA	
+country_174	countries	es	TAYIKISTÁN	
+country_175	countries	es	TIMOR ORIENTAL	
+country_176	countries	es	TOGO	
+country_177	countries	es	TONGA	
+country_178	countries	es	TRINIDAD Y TOBAGO	
+country_179	countries	es	TÚNEZ	
+country_180	countries	es	TURKMENISTÁN	
+country_181	countries	es	TURQUÍA	
+country_182	countries	es	TUVALU	
+country_183	countries	es	UCRANIA	
+country_184	countries	es	UGANDA	
+country_185	countries	es	URUGUAY	
+country_186	countries	es	UZBEKISTÁN	
+country_187	countries	es	VANUATU	
+country_188	countries	es	VATICANO	
+country_189	countries	es	VENEZUELA	
+country_190	countries	es	VIETNAM	
+country_191	countries	es	YEMEN	
+country_192	countries	es	YIBUTI	
+country_193	countries	es	ZAMBIA	
+country_194	countries	es	ZIMBABUE	
+country_195	countries	es	CHEQUIA	
+city_001	cities	es	BUENOS AIRES	
+city_002	cities	es	CÓRDOBA	
+city_003	cities	es	ROSARIO	
+city_004	cities	es	MENDOZA	
+city_005	cities	es	MAR DEL PLATA	
+city_006	cities	es	BARILOCHE	
+city_007	cities	es	MONTEVIDEO	
+city_008	cities	es	SANTIAGO	
+city_009	cities	es	VALPARAÍSO	
+city_010	cities	es	ASUNCIÓN	
+city_011	cities	es	LA PAZ	
+city_012	cities	es	SANTA CRUZ	
+city_013	cities	es	LIMA	
+city_014	cities	es	CUSCO	
+city_015	cities	es	SÃO PAULO	
+city_016	cities	es	RÍO DE JANEIRO	
+city_017	cities	es	BRASILIA	
+city_018	cities	es	SALVADOR	
+city_019	cities	es	PORTO ALEGRE	
+city_020	cities	es	BOGOTÁ	
+city_021	cities	es	MEDELLÍN	
+city_022	cities	es	CARTAGENA	
+city_023	cities	es	CALI	
+city_024	cities	es	QUITO	
+city_025	cities	es	GUAYAQUIL	
+city_026	cities	es	CARACAS	
+city_027	cities	es	CIUDAD DE MÉXICO	
+city_028	cities	es	GUADALAJARA	
+city_029	cities	es	MONTERREY	
+city_030	cities	es	CANCÚN	
+city_031	cities	es	CIUDAD DE PANAMÁ	
+city_032	cities	es	SAN JOSÉ	
+city_033	cities	es	CIUDAD DE GUATEMALA	
+city_034	cities	es	SAN SALVADOR	
+city_035	cities	es	TEGUCIGALPA	
+city_036	cities	es	MANAGUA	
+city_037	cities	es	LA HABANA	
+city_038	cities	es	SANTO DOMINGO	
+city_039	cities	es	SAN JUAN	
+city_040	cities	es	KINGSTON	
+city_041	cities	es	NUEVA YORK	
+city_042	cities	es	LOS ÁNGELES	
+city_043	cities	es	CHICAGO	
+city_044	cities	es	MIAMI	
+city_045	cities	es	BOSTON	
+city_046	cities	es	SAN FRANCISCO	
+city_047	cities	es	LAS VEGAS	
+city_048	cities	es	WASHINGTON	
+city_049	cities	es	SEATTLE	
+city_050	cities	es	NUEVA ORLEANS	
+city_051	cities	es	TORONTO	
+city_052	cities	es	MONTREAL	
+city_053	cities	es	VANCOUVER	
+city_054	cities	es	OTTAWA	
+city_055	cities	es	MADRID	
+city_056	cities	es	BARCELONA	
+city_057	cities	es	SEVILLA	
+city_058	cities	es	VALENCIA	
+city_059	cities	es	BILBAO	
+city_060	cities	es	MÁLAGA	
+city_061	cities	es	LISBOA	
+city_062	cities	es	OPORTO	
+city_063	cities	es	PARÍS	
+city_064	cities	es	LONDRES	
+city_065	cities	es	MANCHESTER	
+city_066	cities	es	LIVERPOOL	
+city_067	cities	es	EDIMBURGO	
+city_068	cities	es	DUBLÍN	
+city_069	cities	es	ROMA	
+city_070	cities	es	MILÁN	
+city_071	cities	es	VENECIA	
+city_072	cities	es	FLORENCIA	
+city_073	cities	es	NÁPOLES	
+city_074	cities	es	TURÍN	
+city_075	cities	es	BERLÍN	
+city_076	cities	es	MÚNICH	
+city_077	cities	es	HAMBURGO	
+city_078	cities	es	FRÁNCFORT	
+city_079	cities	es	COLONIA	
+city_080	cities	es	ÁMSTERDAM	
+city_081	cities	es	BRUSELAS	
+city_082	cities	es	LUXEMBURGO	
+city_083	cities	es	ZÚRICH	
+city_084	cities	es	GINEBRA	
+city_085	cities	es	VIENA	
+city_086	cities	es	PRAGA	
+city_087	cities	es	VARSOVIA	
+city_088	cities	es	CRACOVIA	
+city_089	cities	es	BUDAPEST	
+city_090	cities	es	ATENAS	
+city_091	cities	es	ESTAMBUL	
+city_092	cities	es	COPENHAGUE	
+city_093	cities	es	ESTOCOLMO	
+city_094	cities	es	OSLO	
+city_095	cities	es	HELSINKI	
+city_096	cities	es	REIKIAVIK	
+city_097	cities	es	BELGRADO	
+city_098	cities	es	ZAGREB	
+city_099	cities	es	DUBROVNIK	
+city_100	cities	es	SOFÍA	
+city_101	cities	es	BUCAREST	
+city_102	cities	es	MOSCÚ	
+city_103	cities	es	SAN PETERSBURGO	
+city_104	cities	es	DUBÁI	
+city_105	cities	es	ABU DABI	
+city_106	cities	es	DOHA	
+city_107	cities	es	JERUSALÉN	
+city_108	cities	es	TEL AVIV	
+city_109	cities	es	RIAD	
+city_110	cities	es	TEHERÁN	
+city_111	cities	es	BAGDAD	
+city_112	cities	es	EL CAIRO	
+city_113	cities	es	ALEJANDRÍA	
+city_114	cities	es	CASABLANCA	
+city_115	cities	es	MARRAKECH	
+city_116	cities	es	TÚNEZ	
+city_117	cities	es	ARGEL	
+city_118	cities	es	CIUDAD DEL CABO	
+city_119	cities	es	JOHANNESBURGO	
+city_120	cities	es	NAIROBI	
+city_121	cities	es	ADDIS ABEBA	
+city_122	cities	es	DAKAR	
+city_123	cities	es	LAGOS	
+city_124	cities	es	ACRA	
+city_125	cities	es	TOKIO	
+city_126	cities	es	OSAKA	
+city_127	cities	es	KIOTO	
+city_128	cities	es	SEÚL	
+city_129	cities	es	PEKÍN	
+city_130	cities	es	SHANGHÁI	
+city_131	cities	es	HONG KONG	
+city_132	cities	es	TAIPÉI	
+city_133	cities	es	BANGKOK	
+city_134	cities	es	SINGAPUR	
+city_135	cities	es	KUALA LUMPUR	
+city_136	cities	es	YAKARTA	
+city_137	cities	es	MANILA	
+city_138	cities	es	HANOI	
+city_139	cities	es	HO CHI MINH	
+city_140	cities	es	NUEVA DELHI	
+city_141	cities	es	MUMBAI	
+city_142	cities	es	BANGALORE	
+city_143	cities	es	KATMANDÚ	
+city_144	cities	es	COLOMBO	
+city_145	cities	es	SÍDNEY	
+city_146	cities	es	MELBOURNE	
+city_147	cities	es	BRISBANE	
+city_148	cities	es	PERTH	
+city_149	cities	es	AUCKLAND	
+city_150	cities	es	WELLINGTON	
+car_brand_001	car_brands	es	ABARTH	
+car_brand_002	car_brands	es	ALFA ROMEO	
+car_brand_003	car_brands	es	ALPINE	
+car_brand_004	car_brands	es	ASTON MARTIN	
+car_brand_005	car_brands	es	AUDI	
+car_brand_006	car_brands	es	BENTLEY	
+car_brand_007	car_brands	es	BMW	
+car_brand_008	car_brands	es	BUICK	
+car_brand_009	car_brands	es	BYD	
+car_brand_010	car_brands	es	CADILLAC	
+car_brand_011	car_brands	es	CHEVROLET	
+car_brand_012	car_brands	es	CHRYSLER	
+car_brand_013	car_brands	es	CITROËN	
+car_brand_014	car_brands	es	CUPRA	
+car_brand_015	car_brands	es	DACIA	
+car_brand_016	car_brands	es	DAIHATSU	
+car_brand_017	car_brands	es	DODGE	
+car_brand_018	car_brands	es	FERRARI	
+car_brand_019	car_brands	es	FIAT	
+car_brand_020	car_brands	es	FORD	
+car_brand_021	car_brands	es	GENESIS	
+car_brand_022	car_brands	es	GMC	
+car_brand_023	car_brands	es	HONDA	
+car_brand_024	car_brands	es	HUMMER	
+car_brand_025	car_brands	es	HYUNDAI	
+car_brand_026	car_brands	es	INFINITI	
+car_brand_027	car_brands	es	ISUZU	
+car_brand_028	car_brands	es	JAGUAR	
+car_brand_029	car_brands	es	JEEP	
+car_brand_030	car_brands	es	KIA	
+car_brand_031	car_brands	es	LAMBORGHINI	
+car_brand_032	car_brands	es	LANCIA	
+car_brand_033	car_brands	es	LAND ROVER	
+car_brand_034	car_brands	es	LEXUS	
+car_brand_035	car_brands	es	LINCOLN	
+car_brand_036	car_brands	es	LOTUS	
+car_brand_037	car_brands	es	MASERATI	
+car_brand_038	car_brands	es	MAZDA	
+car_brand_039	car_brands	es	MCLAREN	
+car_brand_040	car_brands	es	MERCEDES-BENZ	
+car_brand_041	car_brands	es	MINI	
+car_brand_042	car_brands	es	MITSUBISHI	
+car_brand_043	car_brands	es	NISSAN	
+car_brand_044	car_brands	es	OPEL	
+car_brand_045	car_brands	es	PAGANI	
+car_brand_046	car_brands	es	PEUGEOT	
+car_brand_047	car_brands	es	POLESTAR	
+car_brand_048	car_brands	es	PONTIAC	
+car_brand_049	car_brands	es	PORSCHE	
+car_brand_050	car_brands	es	RAM	
+car_brand_051	car_brands	es	RENAULT	
+car_brand_052	car_brands	es	ROLLS-ROYCE	
+car_brand_053	car_brands	es	SAAB	
+car_brand_054	car_brands	es	SEAT	
+car_brand_055	car_brands	es	ŠKODA	
+car_brand_056	car_brands	es	SMART	
+car_brand_057	car_brands	es	SUBARU	
+car_brand_058	car_brands	es	SUZUKI	
+car_brand_059	car_brands	es	TESLA	
+car_brand_060	car_brands	es	TOYOTA	
+car_brand_061	car_brands	es	VOLKSWAGEN	
+car_brand_062	car_brands	es	VOLVO	
+rock_band_001	rock_bands	es	THE BEATLES	
+rock_band_002	rock_bands	es	THE ROLLING STONES	
+rock_band_003	rock_bands	es	LED ZEPPELIN	
+rock_band_004	rock_bands	es	PINK FLOYD	
+rock_band_005	rock_bands	es	QUEEN	
+rock_band_006	rock_bands	es	THE WHO	
+rock_band_007	rock_bands	es	THE DOORS	
+rock_band_008	rock_bands	es	DEEP PURPLE	
+rock_band_009	rock_bands	es	BLACK SABBATH	
+rock_band_010	rock_bands	es	AEROSMITH	
+rock_band_011	rock_bands	es	KISS	
+rock_band_012	rock_bands	es	AC/DC	
+rock_band_013	rock_bands	es	FLEETWOOD MAC	
+rock_band_014	rock_bands	es	EAGLES	
+rock_band_015	rock_bands	es	DIRE STRAITS	
+rock_band_016	rock_bands	es	GENESIS	
+rock_band_017	rock_bands	es	YES	
+rock_band_018	rock_bands	es	RUSH	
+rock_band_019	rock_bands	es	JOURNEY	
+rock_band_020	rock_bands	es	FOREIGNER	
+rock_band_021	rock_bands	es	BOSTON	
+rock_band_022	rock_bands	es	TOTO	
+rock_band_023	rock_bands	es	SUPERTRAMP	
+rock_band_024	rock_bands	es	ELECTRIC LIGHT ORCHESTRA	
+rock_band_025	rock_bands	es	LYNYRD SKYNYRD	
+rock_band_026	rock_bands	es	ZZ TOP	
+rock_band_027	rock_bands	es	VAN HALEN	
+rock_band_028	rock_bands	es	DEF LEPPARD	
+rock_band_029	rock_bands	es	BON JOVI	
+rock_band_030	rock_bands	es	GUNS N' ROSES	
+rock_band_031	rock_bands	es	METALLICA	
+rock_band_032	rock_bands	es	IRON MAIDEN	
+rock_band_033	rock_bands	es	JUDAS PRIEST	
+rock_band_034	rock_bands	es	SCORPIONS	
+rock_band_035	rock_bands	es	MOTÖRHEAD	
+rock_band_036	rock_bands	es	MEGADETH	
+rock_band_037	rock_bands	es	SLAYER	
+rock_band_038	rock_bands	es	ANTHRAX	
+rock_band_039	rock_bands	es	PANTERA	
+rock_band_040	rock_bands	es	SEPULTURA	
+rock_band_041	rock_bands	es	DREAM THEATER	
+rock_band_042	rock_bands	es	EUROPE	
+rock_band_043	rock_bands	es	WHITESNAKE	
+rock_band_044	rock_bands	es	MÖTLEY CRÜE	
+rock_band_045	rock_bands	es	POISON	
+rock_band_046	rock_bands	es	TWISTED SISTER	
+rock_band_047	rock_bands	es	SKID ROW	
+rock_band_048	rock_bands	es	ALICE IN CHAINS	
+rock_band_049	rock_bands	es	SOUNDGARDEN	
+rock_band_050	rock_bands	es	PEARL JAM	
+rock_band_051	rock_bands	es	NIRVANA	
+rock_band_052	rock_bands	es	FOO FIGHTERS	
+rock_band_053	rock_bands	es	STONE TEMPLE PILOTS	
+rock_band_054	rock_bands	es	RED HOT CHILI PEPPERS	
+rock_band_055	rock_bands	es	THE SMASHING PUMPKINS	
+rock_band_056	rock_bands	es	RADIOHEAD	
+rock_band_057	rock_bands	es	OASIS	
+rock_band_058	rock_bands	es	BLUR	
+rock_band_059	rock_bands	es	PULP	
+rock_band_060	rock_bands	es	THE VERVE	
+rock_band_061	rock_bands	es	MUSE	
+rock_band_062	rock_bands	es	COLDPLAY	
+rock_band_063	rock_bands	es	ARCTIC MONKEYS	
+rock_band_064	rock_bands	es	THE STROKES	
+rock_band_065	rock_bands	es	THE KILLERS	
+rock_band_066	rock_bands	es	KINGS OF LEON	
+rock_band_067	rock_bands	es	FRANZ FERDINAND	
+rock_band_068	rock_bands	es	LINKIN PARK	
+rock_band_069	rock_bands	es	GREEN DAY	
+rock_band_070	rock_bands	es	THE OFFSPRING	
+rock_band_071	rock_bands	es	BLINK 182	
+rock_band_072	rock_bands	es	SUM 41	
+rock_band_073	rock_bands	es	PARAMORE	
+rock_band_074	rock_bands	es	EVANESCENCE	
+rock_band_075	rock_bands	es	GARBAGE	
+rock_band_076	rock_bands	es	NO DOUBT	
+rock_band_077	rock_bands	es	WEEZER	
+rock_band_078	rock_bands	es	R.E.M.	
+rock_band_079	rock_bands	es	U2	
+rock_band_080	rock_bands	es	THE CURE	
+rock_band_081	rock_bands	es	DEPECHE MODE	
+rock_band_082	rock_bands	es	NEW ORDER	
+rock_band_083	rock_bands	es	JOY DIVISION	
+rock_band_084	rock_bands	es	THE SMITHS	
+rock_band_085	rock_bands	es	TALKING HEADS	
+rock_band_086	rock_bands	es	BLONDIE	
+rock_band_087	rock_bands	es	RAMONES	
+rock_band_088	rock_bands	es	THE CLASH	
+rock_band_089	rock_bands	es	SEX PISTOLS	
+rock_band_090	rock_bands	es	DEAD KENNEDYS	
+rock_band_091	rock_bands	es	PIXIES	
+rock_band_092	rock_bands	es	SONIC YOUTH	
+rock_band_093	rock_bands	es	JANE'S ADDICTION	
+rock_band_094	rock_bands	es	RAGE AGAINST THE MACHINE	
+rock_band_095	rock_bands	es	SYSTEM OF A DOWN	
+rock_band_096	rock_bands	es	KORN	
+rock_band_097	rock_bands	es	LIMP BIZKIT	
+rock_band_098	rock_bands	es	SLIPKNOT	
+rock_band_099	rock_bands	es	TOOL	
+rock_band_100	rock_bands	es	NINE INCH NAILS	
+rock_band_101	rock_bands	es	FAITH NO MORE	
+rock_band_102	rock_bands	es	PRIMUS	
+rock_band_103	rock_bands	es	THE BLACK KEYS	
+rock_band_104	rock_bands	es	THE WHITE STRIPES	
+rock_band_105	rock_bands	es	PLACEBO	
+rock_band_106	rock_bands	es	INTERPOL	
+rock_band_107	rock_bands	es	THE CRANBERRIES	
+rock_band_108	rock_bands	es	THE POLICE	
+rock_band_109	rock_bands	es	SODA STEREO	
+rock_band_110	rock_bands	es	VIRUS	
+rock_band_111	rock_bands	es	SUMO	
+rock_band_112	rock_bands	es	LOS REDONDOS	
+rock_band_113	rock_bands	es	DIVIDIDOS	
+rock_band_114	rock_bands	es	LAS PELOTAS	
+rock_band_115	rock_bands	es	BABASÓNICOS	
+rock_band_116	rock_bands	es	LOS PIOJOS	
+rock_band_117	rock_bands	es	LA RENGA	
+rock_band_118	rock_bands	es	BERSUIT VERGARABAT	
+rock_band_119	rock_bands	es	CATUPECU MACHU	
+rock_band_120	rock_bands	es	LOS FABULOSOS CADILLACS	
+rock_band_121	rock_bands	es	ENANITOS VERDES	
+rock_band_122	rock_bands	es	RATA BLANCA	
+rock_band_123	rock_bands	es	AIRBAG	
+rock_band_124	rock_bands	es	HÉROES DEL SILENCIO	
+rock_band_125	rock_bands	es	EXTREMODURO	
+rock_band_126	rock_bands	es	MAGO DE OZ	
+rock_band_127	rock_bands	es	BARÓN ROJO	
+rock_band_128	rock_bands	es	LOS RODRÍGUEZ	
+rock_band_129	rock_bands	es	DUNCAN DHU	
+rock_band_130	rock_bands	es	MANÁ	
+rock_band_131	rock_bands	es	CAFÉ TACVBA	
+rock_band_132	rock_bands	es	MOLOTOV	
+rock_band_133	rock_bands	es	ATERCIOPELADOS	
+rock_band_134	rock_bands	es	LOS PRISIONEROS	
+rock_band_135	rock_bands	es	LOS BUNKERS	
+rock_band_136	rock_bands	es	LA LEY	
+rock_band_137	rock_bands	es	ZOÉ	
+rock_band_138	rock_bands	es	CAIFANES	
+rock_band_139	rock_bands	es	LOS TRES	
+rock_band_140	rock_bands	es	LEGIÃO URBANA	
+rock_band_141	rock_bands	es	TITÃS	
+country_001	countries	en	AFGHANISTAN	
+country_002	countries	en	ALBANIA	
+country_003	countries	en	GERMANY	
+country_004	countries	en	ANDORRA	
+country_005	countries	en	ANGOLA	
+country_006	countries	en	ANTIGUA AND BARBUDA	
+country_007	countries	en	SAUDI ARABIA	
+country_008	countries	en	ALGERIA	
+country_009	countries	en	ARGENTINA	
+country_010	countries	en	ARMENIA	
+country_011	countries	en	AUSTRALIA	
+country_012	countries	en	AUSTRIA	
+country_013	countries	en	AZERBAIJAN	
+country_014	countries	en	BAHAMAS	
+country_015	countries	en	BANGLADESH	
+country_016	countries	en	BARBADOS	
+country_017	countries	en	BAHRAIN	
+country_018	countries	en	BELGIUM	
+country_019	countries	en	BELIZE	
+country_020	countries	en	BENIN	
+country_021	countries	en	BELARUS	
+country_022	countries	en	BOLIVIA	
+country_023	countries	en	BOSNIA AND HERZEGOVINA	
+country_024	countries	en	BOTSWANA	
+country_025	countries	en	BRAZIL	
+country_026	countries	en	BRUNEI	
+country_027	countries	en	BULGARIA	
+country_028	countries	en	BURKINA FASO	
+country_029	countries	en	BURUNDI	
+country_030	countries	en	BHUTAN	
+country_031	countries	en	CAPE VERDE	
+country_032	countries	en	CAMBODIA	
+country_033	countries	en	CAMEROON	
+country_034	countries	en	CANADA	
+country_035	countries	en	QATAR	
+country_036	countries	en	CHAD	
+country_037	countries	en	CHILE	
+country_038	countries	en	CHINA	
+country_039	countries	en	CYPRUS	
+country_040	countries	en	COLOMBIA	
+country_041	countries	en	COMOROS	
+country_042	countries	en	NORTH KOREA	
+country_043	countries	en	SOUTH KOREA	
+country_044	countries	en	IVORY COAST	
+country_045	countries	en	COSTA RICA	
+country_046	countries	en	CROATIA	
+country_047	countries	en	CUBA	
+country_048	countries	en	DENMARK	
+country_049	countries	en	DOMINICA	
+country_050	countries	en	ECUADOR	
+country_051	countries	en	EGYPT	
+country_052	countries	en	EL SALVADOR	
+country_053	countries	en	UNITED ARAB EMIRATES	
+country_054	countries	en	ERITREA	
+country_055	countries	en	SLOVAKIA	
+country_056	countries	en	SLOVENIA	
+country_057	countries	en	SPAIN	
+country_058	countries	en	UNITED STATES	
+country_059	countries	en	ESTONIA	
+country_060	countries	en	ESWATINI	
+country_061	countries	en	ETHIOPIA	
+country_062	countries	en	PHILIPPINES	
+country_063	countries	en	FINLAND	
+country_064	countries	en	FIJI	
+country_065	countries	en	FRANCE	
+country_066	countries	en	GABON	
+country_067	countries	en	GAMBIA	
+country_068	countries	en	GEORGIA	
+country_069	countries	en	GHANA	
+country_070	countries	en	GRENADA	
+country_071	countries	en	GREECE	
+country_072	countries	en	GUATEMALA	
+country_073	countries	en	GUINEA	
+country_074	countries	en	GUINEA-BISSAU	
+country_075	countries	en	EQUATORIAL GUINEA	
+country_076	countries	en	GUYANA	
+country_077	countries	en	HAITI	
+country_078	countries	en	HONDURAS	
+country_079	countries	en	HUNGARY	
+country_080	countries	en	INDIA	
+country_081	countries	en	INDONESIA	
+country_082	countries	en	IRAQ	
+country_083	countries	en	IRAN	
+country_084	countries	en	IRELAND	
+country_085	countries	en	ICELAND	
+country_086	countries	en	MARSHALL ISLANDS	
+country_087	countries	en	SOLOMON ISLANDS	
+country_088	countries	en	ISRAEL	
+country_089	countries	en	ITALY	
+country_090	countries	en	JAMAICA	
+country_091	countries	en	JAPAN	
+country_092	countries	en	JORDAN	
+country_093	countries	en	KAZAKHSTAN	
+country_094	countries	en	KENYA	
+country_095	countries	en	KYRGYZSTAN	
+country_096	countries	en	KIRIBATI	
+country_097	countries	en	KUWAIT	
+country_098	countries	en	LAOS	
+country_099	countries	en	LESOTHO	
+country_100	countries	en	LATVIA	
+country_101	countries	en	LEBANON	
+country_102	countries	en	LIBERIA	
+country_103	countries	en	LIBYA	
+country_104	countries	en	LIECHTENSTEIN	
+country_105	countries	en	LITHUANIA	
+country_106	countries	en	LUXEMBOURG	
+country_107	countries	en	NORTH MACEDONIA	
+country_108	countries	en	MADAGASCAR	
+country_109	countries	en	MALAYSIA	
+country_110	countries	en	MALAWI	
+country_111	countries	en	MALDIVES	
+country_112	countries	en	MALI	
+country_113	countries	en	MALTA	
+country_114	countries	en	MOROCCO	
+country_115	countries	en	MAURITIUS	
+country_116	countries	en	MAURITANIA	
+country_117	countries	en	MEXICO	
+country_118	countries	en	MICRONESIA	
+country_119	countries	en	MOLDOVA	
+country_120	countries	en	MONACO	
+country_121	countries	en	MONGOLIA	
+country_122	countries	en	MONTENEGRO	
+country_123	countries	en	MOZAMBIQUE	
+country_124	countries	en	MYANMAR	
+country_125	countries	en	NAMIBIA	
+country_126	countries	en	NAURU	
+country_127	countries	en	NEPAL	
+country_128	countries	en	NICARAGUA	
+country_129	countries	en	NIGER	
+country_130	countries	en	NIGERIA	
+country_131	countries	en	NORWAY	
+country_132	countries	en	NEW ZEALAND	
+country_133	countries	en	OMAN	
+country_134	countries	en	NETHERLANDS	
+country_135	countries	en	PAKISTAN	
+country_136	countries	en	PALAU	
+country_137	countries	en	PALESTINE	
+country_138	countries	en	PANAMA	
+country_139	countries	en	PAPUA NEW GUINEA	
+country_140	countries	en	PARAGUAY	
+country_141	countries	en	PERU	
+country_142	countries	en	POLAND	
+country_143	countries	en	PORTUGAL	
+country_144	countries	en	UNITED KINGDOM	
+country_145	countries	en	CENTRAL AFRICAN REPUBLIC	
+country_146	countries	en	REPUBLIC OF THE CONGO	
+country_147	countries	en	DEMOCRATIC REPUBLIC OF THE CONGO	
+country_148	countries	en	DOMINICAN REPUBLIC	
+country_149	countries	en	RWANDA	
+country_150	countries	en	ROMANIA	
+country_151	countries	en	RUSSIA	
+country_152	countries	en	SAMOA	
+country_153	countries	en	SAINT KITTS AND NEVIS	
+country_154	countries	en	SAN MARINO	
+country_155	countries	en	SAINT VINCENT AND THE GRENADINES	
+country_156	countries	en	SAINT LUCIA	
+country_157	countries	en	SAO TOME AND PRINCIPE	
+country_158	countries	en	SENEGAL	
+country_159	countries	en	SERBIA	
+country_160	countries	en	SEYCHELLES	
+country_161	countries	en	SIERRA LEONE	
+country_162	countries	en	SINGAPORE	
+country_163	countries	en	SYRIA	
+country_164	countries	en	SOMALIA	
+country_165	countries	en	SRI LANKA	
+country_166	countries	en	SOUTH AFRICA	
+country_167	countries	en	SUDAN	
+country_168	countries	en	SOUTH SUDAN	
+country_169	countries	en	SWEDEN	
+country_170	countries	en	SWITZERLAND	
+country_171	countries	en	SURINAME	
+country_172	countries	en	THAILAND	
+country_173	countries	en	TANZANIA	
+country_174	countries	en	TAJIKISTAN	
+country_175	countries	en	EAST TIMOR	
+country_176	countries	en	TOGO	
+country_177	countries	en	TONGA	
+country_178	countries	en	TRINIDAD AND TOBAGO	
+country_179	countries	en	TUNISIA	
+country_180	countries	en	TURKMENISTAN	
+country_181	countries	en	TURKEY	
+country_182	countries	en	TUVALU	
+country_183	countries	en	UKRAINE	
+country_184	countries	en	UGANDA	
+country_185	countries	en	URUGUAY	
+country_186	countries	en	UZBEKISTAN	
+country_187	countries	en	VANUATU	
+country_188	countries	en	VATICAN CITY	
+country_189	countries	en	VENEZUELA	
+country_190	countries	en	VIETNAM	
+country_191	countries	en	YEMEN	
+country_192	countries	en	DJIBOUTI	
+country_193	countries	en	ZAMBIA	
+country_194	countries	en	ZIMBABWE	
+country_195	countries	en	CZECHIA	
+city_001	cities	en	BUENOS AIRES	
+city_002	cities	en	CORDOBA	
+city_003	cities	en	ROSARIO	
+city_004	cities	en	MENDOZA	
+city_005	cities	en	MAR DEL PLATA	
+city_006	cities	en	BARILOCHE	
+city_007	cities	en	MONTEVIDEO	
+city_008	cities	en	SANTIAGO	
+city_009	cities	en	VALPARAISO	
+city_010	cities	en	ASUNCION	
+city_011	cities	en	LA PAZ	
+city_012	cities	en	SANTA CRUZ	
+city_013	cities	en	LIMA	
+city_014	cities	en	CUSCO	
+city_015	cities	en	SÃO PAULO	
+city_016	cities	en	RIO DE JANEIRO	
+city_017	cities	en	BRASILIA	
+city_018	cities	en	SALVADOR	
+city_019	cities	en	PORTO ALEGRE	
+city_020	cities	en	BOGOTA	
+city_021	cities	en	MEDELLIN	
+city_022	cities	en	CARTAGENA	
+city_023	cities	en	CALI	
+city_024	cities	en	QUITO	
+city_025	cities	en	GUAYAQUIL	
+city_026	cities	en	CARACAS	
+city_027	cities	en	MEXICO CITY	
+city_028	cities	en	GUADALAJARA	
+city_029	cities	en	MONTERREY	
+city_030	cities	en	CANCUN	
+city_031	cities	en	PANAMA CITY	
+city_032	cities	en	SAN JOSE	
+city_033	cities	en	GUATEMALA CITY	
+city_034	cities	en	SAN SALVADOR	
+city_035	cities	en	TEGUCIGALPA	
+city_036	cities	en	MANAGUA	
+city_037	cities	en	HAVANA	
+city_038	cities	en	SANTO DOMINGO	
+city_039	cities	en	SAN JUAN	
+city_040	cities	en	KINGSTON	
+city_041	cities	en	NEW YORK	
+city_042	cities	en	LOS ANGELES	
+city_043	cities	en	CHICAGO	
+city_044	cities	en	MIAMI	
+city_045	cities	en	BOSTON	
+city_046	cities	en	SAN FRANCISCO	
+city_047	cities	en	LAS VEGAS	
+city_048	cities	en	WASHINGTON	
+city_049	cities	en	SEATTLE	
+city_050	cities	en	NEW ORLEANS	
+city_051	cities	en	TORONTO	
+city_052	cities	en	MONTREAL	
+city_053	cities	en	VANCOUVER	
+city_054	cities	en	OTTAWA	
+city_055	cities	en	MADRID	
+city_056	cities	en	BARCELONA	
+city_057	cities	en	SEVILLE	
+city_058	cities	en	VALENCIA	
+city_059	cities	en	BILBAO	
+city_060	cities	en	MALAGA	
+city_061	cities	en	LISBON	
+city_062	cities	en	PORTO	
+city_063	cities	en	PARIS	
+city_064	cities	en	LONDON	
+city_065	cities	en	MANCHESTER	
+city_066	cities	en	LIVERPOOL	
+city_067	cities	en	EDINBURGH	
+city_068	cities	en	DUBLIN	
+city_069	cities	en	ROME	
+city_070	cities	en	MILAN	
+city_071	cities	en	VENICE	
+city_072	cities	en	FLORENCE	
+city_073	cities	en	NAPLES	
+city_074	cities	en	TURIN	
+city_075	cities	en	BERLIN	
+city_076	cities	en	MUNICH	
+city_077	cities	en	HAMBURG	
+city_078	cities	en	FRANKFURT	
+city_079	cities	en	COLOGNE	
+city_080	cities	en	AMSTERDAM	
+city_081	cities	en	BRUSSELS	
+city_082	cities	en	LUXEMBOURG	
+city_083	cities	en	ZURICH	
+city_084	cities	en	GENEVA	
+city_085	cities	en	VIENNA	
+city_086	cities	en	PRAGUE	
+city_087	cities	en	WARSAW	
+city_088	cities	en	KRAKOW	
+city_089	cities	en	BUDAPEST	
+city_090	cities	en	ATHENS	
+city_091	cities	en	ISTANBUL	
+city_092	cities	en	COPENHAGEN	
+city_093	cities	en	STOCKHOLM	
+city_094	cities	en	OSLO	
+city_095	cities	en	HELSINKI	
+city_096	cities	en	REYKJAVIK	
+city_097	cities	en	BELGRADE	
+city_098	cities	en	ZAGREB	
+city_099	cities	en	DUBROVNIK	
+city_100	cities	en	SOFIA	
+city_101	cities	en	BUCHAREST	
+city_102	cities	en	MOSCOW	
+city_103	cities	en	SAINT PETERSBURG	
+city_104	cities	en	DUBAI	
+city_105	cities	en	ABU DHABI	
+city_106	cities	en	DOHA	
+city_107	cities	en	JERUSALEM	
+city_108	cities	en	TEL AVIV	
+city_109	cities	en	RIYADH	
+city_110	cities	en	TEHRAN	
+city_111	cities	en	BAGHDAD	
+city_112	cities	en	CAIRO	
+city_113	cities	en	ALEXANDRIA	
+city_114	cities	en	CASABLANCA	
+city_115	cities	en	MARRAKECH	
+city_116	cities	en	TUNIS	
+city_117	cities	en	ALGIERS	
+city_118	cities	en	CAPE TOWN	
+city_119	cities	en	JOHANNESBURG	
+city_120	cities	en	NAIROBI	
+city_121	cities	en	ADDIS ABABA	
+city_122	cities	en	DAKAR	
+city_123	cities	en	LAGOS	
+city_124	cities	en	ACCRA	
+city_125	cities	en	TOKYO	
+city_126	cities	en	OSAKA	
+city_127	cities	en	KYOTO	
+city_128	cities	en	SEOUL	
+city_129	cities	en	BEIJING	
+city_130	cities	en	SHANGHAI	
+city_131	cities	en	HONG KONG	
+city_132	cities	en	TAIPEI	
+city_133	cities	en	BANGKOK	
+city_134	cities	en	SINGAPORE	
+city_135	cities	en	KUALA LUMPUR	
+city_136	cities	en	JAKARTA	
+city_137	cities	en	MANILA	
+city_138	cities	en	HANOI	
+city_139	cities	en	HO CHI MINH	
+city_140	cities	en	NEW DELHI	
+city_141	cities	en	MUMBAI	
+city_142	cities	en	BANGALORE	
+city_143	cities	en	KATHMANDU	
+city_144	cities	en	COLOMBO	
+city_145	cities	en	SYDNEY	
+city_146	cities	en	MELBOURNE	
+city_147	cities	en	BRISBANE	
+city_148	cities	en	PERTH	
+city_149	cities	en	AUCKLAND	
+city_150	cities	en	WELLINGTON	
+car_brand_001	car_brands	en	ABARTH	
+car_brand_002	car_brands	en	ALFA ROMEO	
+car_brand_003	car_brands	en	ALPINE	
+car_brand_004	car_brands	en	ASTON MARTIN	
+car_brand_005	car_brands	en	AUDI	
+car_brand_006	car_brands	en	BENTLEY	
+car_brand_007	car_brands	en	BMW	
+car_brand_008	car_brands	en	BUICK	
+car_brand_009	car_brands	en	BYD	
+car_brand_010	car_brands	en	CADILLAC	
+car_brand_011	car_brands	en	CHEVROLET	
+car_brand_012	car_brands	en	CHRYSLER	
+car_brand_013	car_brands	en	CITROËN	
+car_brand_014	car_brands	en	CUPRA	
+car_brand_015	car_brands	en	DACIA	
+car_brand_016	car_brands	en	DAIHATSU	
+car_brand_017	car_brands	en	DODGE	
+car_brand_018	car_brands	en	FERRARI	
+car_brand_019	car_brands	en	FIAT	
+car_brand_020	car_brands	en	FORD	
+car_brand_021	car_brands	en	GENESIS	
+car_brand_022	car_brands	en	GMC	
+car_brand_023	car_brands	en	HONDA	
+car_brand_024	car_brands	en	HUMMER	
+car_brand_025	car_brands	en	HYUNDAI	
+car_brand_026	car_brands	en	INFINITI	
+car_brand_027	car_brands	en	ISUZU	
+car_brand_028	car_brands	en	JAGUAR	
+car_brand_029	car_brands	en	JEEP	
+car_brand_030	car_brands	en	KIA	
+car_brand_031	car_brands	en	LAMBORGHINI	
+car_brand_032	car_brands	en	LANCIA	
+car_brand_033	car_brands	en	LAND ROVER	
+car_brand_034	car_brands	en	LEXUS	
+car_brand_035	car_brands	en	LINCOLN	
+car_brand_036	car_brands	en	LOTUS	
+car_brand_037	car_brands	en	MASERATI	
+car_brand_038	car_brands	en	MAZDA	
+car_brand_039	car_brands	en	MCLAREN	
+car_brand_040	car_brands	en	MERCEDES-BENZ	
+car_brand_041	car_brands	en	MINI	
+car_brand_042	car_brands	en	MITSUBISHI	
+car_brand_043	car_brands	en	NISSAN	
+car_brand_044	car_brands	en	OPEL	
+car_brand_045	car_brands	en	PAGANI	
+car_brand_046	car_brands	en	PEUGEOT	
+car_brand_047	car_brands	en	POLESTAR	
+car_brand_048	car_brands	en	PONTIAC	
+car_brand_049	car_brands	en	PORSCHE	
+car_brand_050	car_brands	en	RAM	
+car_brand_051	car_brands	en	RENAULT	
+car_brand_052	car_brands	en	ROLLS-ROYCE	
+car_brand_053	car_brands	en	SAAB	
+car_brand_054	car_brands	en	SEAT	
+car_brand_055	car_brands	en	ŠKODA	
+car_brand_056	car_brands	en	SMART	
+car_brand_057	car_brands	en	SUBARU	
+car_brand_058	car_brands	en	SUZUKI	
+car_brand_059	car_brands	en	TESLA	
+car_brand_060	car_brands	en	TOYOTA	
+car_brand_061	car_brands	en	VOLKSWAGEN	
+car_brand_062	car_brands	en	VOLVO	
+rock_band_001	rock_bands	en	THE BEATLES	
+rock_band_002	rock_bands	en	THE ROLLING STONES	
+rock_band_003	rock_bands	en	LED ZEPPELIN	
+rock_band_004	rock_bands	en	PINK FLOYD	
+rock_band_005	rock_bands	en	QUEEN	
+rock_band_006	rock_bands	en	THE WHO	
+rock_band_007	rock_bands	en	THE DOORS	
+rock_band_008	rock_bands	en	DEEP PURPLE	
+rock_band_009	rock_bands	en	BLACK SABBATH	
+rock_band_010	rock_bands	en	AEROSMITH	
+rock_band_011	rock_bands	en	KISS	
+rock_band_012	rock_bands	en	AC/DC	
+rock_band_013	rock_bands	en	FLEETWOOD MAC	
+rock_band_014	rock_bands	en	EAGLES	
+rock_band_015	rock_bands	en	DIRE STRAITS	
+rock_band_016	rock_bands	en	GENESIS	
+rock_band_017	rock_bands	en	YES	
+rock_band_018	rock_bands	en	RUSH	
+rock_band_019	rock_bands	en	JOURNEY	
+rock_band_020	rock_bands	en	FOREIGNER	
+rock_band_021	rock_bands	en	BOSTON	
+rock_band_022	rock_bands	en	TOTO	
+rock_band_023	rock_bands	en	SUPERTRAMP	
+rock_band_024	rock_bands	en	ELECTRIC LIGHT ORCHESTRA	
+rock_band_025	rock_bands	en	LYNYRD SKYNYRD	
+rock_band_026	rock_bands	en	ZZ TOP	
+rock_band_027	rock_bands	en	VAN HALEN	
+rock_band_028	rock_bands	en	DEF LEPPARD	
+rock_band_029	rock_bands	en	BON JOVI	
+rock_band_030	rock_bands	en	GUNS N' ROSES	
+rock_band_031	rock_bands	en	METALLICA	
+rock_band_032	rock_bands	en	IRON MAIDEN	
+rock_band_033	rock_bands	en	JUDAS PRIEST	
+rock_band_034	rock_bands	en	SCORPIONS	
+rock_band_035	rock_bands	en	MOTÖRHEAD	
+rock_band_036	rock_bands	en	MEGADETH	
+rock_band_037	rock_bands	en	SLAYER	
+rock_band_038	rock_bands	en	ANTHRAX	
+rock_band_039	rock_bands	en	PANTERA	
+rock_band_040	rock_bands	en	SEPULTURA	
+rock_band_041	rock_bands	en	DREAM THEATER	
+rock_band_042	rock_bands	en	EUROPE	
+rock_band_043	rock_bands	en	WHITESNAKE	
+rock_band_044	rock_bands	en	MÖTLEY CRÜE	
+rock_band_045	rock_bands	en	POISON	
+rock_band_046	rock_bands	en	TWISTED SISTER	
+rock_band_047	rock_bands	en	SKID ROW	
+rock_band_048	rock_bands	en	ALICE IN CHAINS	
+rock_band_049	rock_bands	en	SOUNDGARDEN	
+rock_band_050	rock_bands	en	PEARL JAM	
+rock_band_051	rock_bands	en	NIRVANA	
+rock_band_052	rock_bands	en	FOO FIGHTERS	
+rock_band_053	rock_bands	en	STONE TEMPLE PILOTS	
+rock_band_054	rock_bands	en	RED HOT CHILI PEPPERS	
+rock_band_055	rock_bands	en	THE SMASHING PUMPKINS	
+rock_band_056	rock_bands	en	RADIOHEAD	
+rock_band_057	rock_bands	en	OASIS	
+rock_band_058	rock_bands	en	BLUR	
+rock_band_059	rock_bands	en	PULP	
+rock_band_060	rock_bands	en	THE VERVE	
+rock_band_061	rock_bands	en	MUSE	
+rock_band_062	rock_bands	en	COLDPLAY	
+rock_band_063	rock_bands	en	ARCTIC MONKEYS	
+rock_band_064	rock_bands	en	THE STROKES	
+rock_band_065	rock_bands	en	THE KILLERS	
+rock_band_066	rock_bands	en	KINGS OF LEON	
+rock_band_067	rock_bands	en	FRANZ FERDINAND	
+rock_band_068	rock_bands	en	LINKIN PARK	
+rock_band_069	rock_bands	en	GREEN DAY	
+rock_band_070	rock_bands	en	THE OFFSPRING	
+rock_band_071	rock_bands	en	BLINK 182	
+rock_band_072	rock_bands	en	SUM 41	
+rock_band_073	rock_bands	en	PARAMORE	
+rock_band_074	rock_bands	en	EVANESCENCE	
+rock_band_075	rock_bands	en	GARBAGE	
+rock_band_076	rock_bands	en	NO DOUBT	
+rock_band_077	rock_bands	en	WEEZER	
+rock_band_078	rock_bands	en	R.E.M.	
+rock_band_079	rock_bands	en	U2	
+rock_band_080	rock_bands	en	THE CURE	
+rock_band_081	rock_bands	en	DEPECHE MODE	
+rock_band_082	rock_bands	en	NEW ORDER	
+rock_band_083	rock_bands	en	JOY DIVISION	
+rock_band_084	rock_bands	en	THE SMITHS	
+rock_band_085	rock_bands	en	TALKING HEADS	
+rock_band_086	rock_bands	en	BLONDIE	
+rock_band_087	rock_bands	en	RAMONES	
+rock_band_088	rock_bands	en	THE CLASH	
+rock_band_089	rock_bands	en	SEX PISTOLS	
+rock_band_090	rock_bands	en	DEAD KENNEDYS	
+rock_band_091	rock_bands	en	PIXIES	
+rock_band_092	rock_bands	en	SONIC YOUTH	
+rock_band_093	rock_bands	en	JANE'S ADDICTION	
+rock_band_094	rock_bands	en	RAGE AGAINST THE MACHINE	
+rock_band_095	rock_bands	en	SYSTEM OF A DOWN	
+rock_band_096	rock_bands	en	KORN	
+rock_band_097	rock_bands	en	LIMP BIZKIT	
+rock_band_098	rock_bands	en	SLIPKNOT	
+rock_band_099	rock_bands	en	TOOL	
+rock_band_100	rock_bands	en	NINE INCH NAILS	
+rock_band_101	rock_bands	en	FAITH NO MORE	
+rock_band_102	rock_bands	en	PRIMUS	
+rock_band_103	rock_bands	en	THE BLACK KEYS	
+rock_band_104	rock_bands	en	THE WHITE STRIPES	
+rock_band_105	rock_bands	en	PLACEBO	
+rock_band_106	rock_bands	en	INTERPOL	
+rock_band_107	rock_bands	en	THE CRANBERRIES	
+rock_band_108	rock_bands	en	THE POLICE	
+rock_band_109	rock_bands	en	SODA STEREO	
+rock_band_110	rock_bands	en	VIRUS	
+rock_band_111	rock_bands	en	SUMO	
+rock_band_112	rock_bands	en	LOS REDONDOS	
+rock_band_113	rock_bands	en	DIVIDIDOS	
+rock_band_114	rock_bands	en	LAS PELOTAS	
+rock_band_115	rock_bands	en	BABASÓNICOS	
+rock_band_116	rock_bands	en	LOS PIOJOS	
+rock_band_117	rock_bands	en	LA RENGA	
+rock_band_118	rock_bands	en	BERSUIT VERGARABAT	
+rock_band_119	rock_bands	en	CATUPECU MACHU	
+rock_band_120	rock_bands	en	LOS FABULOSOS CADILLACS	
+rock_band_121	rock_bands	en	ENANITOS VERDES	
+rock_band_122	rock_bands	en	RATA BLANCA	
+rock_band_123	rock_bands	en	AIRBAG	
+rock_band_124	rock_bands	en	HÉROES DEL SILENCIO	
+rock_band_125	rock_bands	en	EXTREMODURO	
+rock_band_126	rock_bands	en	MAGO DE OZ	
+rock_band_127	rock_bands	en	BARÓN ROJO	
+rock_band_128	rock_bands	en	LOS RODRÍGUEZ	
+rock_band_129	rock_bands	en	DUNCAN DHU	
+rock_band_130	rock_bands	en	MANÁ	
+rock_band_131	rock_bands	en	CAFÉ TACVBA	
+rock_band_132	rock_bands	en	MOLOTOV	
+rock_band_133	rock_bands	en	ATERCIOPELADOS	
+rock_band_134	rock_bands	en	LOS PRISIONEROS	
+rock_band_135	rock_bands	en	LOS BUNKERS	
+rock_band_136	rock_bands	en	LA LEY	
+rock_band_137	rock_bands	en	ZOÉ	
+rock_band_138	rock_bands	en	CAIFANES	
+rock_band_139	rock_bands	en	LOS TRES	
+rock_band_140	rock_bands	en	LEGIÃO URBANA	
+rock_band_141	rock_bands	en	TITÃS	
+football_001	football_teams	es	BOCA JUNIORS	
+football_002	football_teams	es	RIVER PLATE	
+football_003	football_teams	es	RACING CLUB	
+football_004	football_teams	es	INDEPENDIENTE	
+football_005	football_teams	es	SAN LORENZO	
+football_006	football_teams	es	VÉLEZ SARSFIELD	
+football_007	football_teams	es	HURACÁN	
+football_008	football_teams	es	ESTUDIANTES	
+football_009	football_teams	es	GIMNASIA LA PLATA	
+football_010	football_teams	es	ROSARIO CENTRAL	
+football_011	football_teams	es	NEWELL'S OLD BOYS	
+football_012	football_teams	es	ARGENTINOS JUNIORS	
+football_013	football_teams	es	TALLERES	
+football_014	football_teams	es	BELGRANO	
+football_015	football_teams	es	INSTITUTO	
+football_016	football_teams	es	LANÚS	
+football_017	football_teams	es	BANFIELD	
+football_018	football_teams	es	DEFENSA Y JUSTICIA	
+football_019	football_teams	es	TIGRE	
+football_020	football_teams	es	PLATENSE	
+football_021	football_teams	es	FERRO CARRIL OESTE	
+football_022	football_teams	es	CHACARITA JUNIORS	
+football_023	football_teams	es	QUILMES	
+football_024	football_teams	es	NUEVA CHICAGO	
+football_025	football_teams	es	ALL BOYS	
+football_026	football_teams	es	ATLANTA	
+football_027	football_teams	es	COLÓN	
+football_028	football_teams	es	UNIÓN DE SANTA FE	
+football_029	football_teams	es	GODOY CRUZ	
+football_030	football_teams	es	SAN MARTÍN DE TUCUMÁN	
+football_031	football_teams	es	ATLÉTICO TUCUMÁN	
+football_032	football_teams	es	CENTRAL CÓRDOBA	
+football_033	football_teams	es	SARMIENTO	
+football_034	football_teams	es	INDEPENDIENTE RIVADAVIA	
+football_035	football_teams	es	ALDOSIVI	
+football_036	football_teams	es	FLAMENGO	
+football_037	football_teams	es	FLUMINENSE	
+football_038	football_teams	es	VASCO DA GAMA	
+football_039	football_teams	es	BOTAFOGO	
+football_040	football_teams	es	CORINTHIANS	
+football_041	football_teams	es	PALMEIRAS	
+football_042	football_teams	es	SÃO PAULO	
+football_043	football_teams	es	SANTOS	
+football_044	football_teams	es	GRÊMIO	
+football_045	football_teams	es	INTERNACIONAL	
+football_046	football_teams	es	CRUZEIRO	
+football_047	football_teams	es	ATLÉTICO MINEIRO	
+football_048	football_teams	es	ATHLETICO PARANAENSE	
+football_049	football_teams	es	CORITIBA	
+football_050	football_teams	es	BAHIA	
+football_051	football_teams	es	SPORT RECIFE	
+football_052	football_teams	es	FORTALEZA	
+football_053	football_teams	es	CEARÁ	
+football_054	football_teams	es	PEÑAROL	
+football_055	football_teams	es	NACIONAL	
+football_056	football_teams	es	DEFENSOR SPORTING	
+football_057	football_teams	es	DANUBIO	
+football_058	football_teams	es	LIVERPOOL MONTEVIDEO	
+football_059	football_teams	es	MONTEVIDEO WANDERERS	
+football_060	football_teams	es	CERRO PORTEÑO	
+football_061	football_teams	es	OLIMPIA	
+football_062	football_teams	es	LIBERTAD	
+football_063	football_teams	es	GUARANÍ	
+football_064	football_teams	es	NACIONAL ASUNCIÓN	
+football_065	football_teams	es	SPORTIVO LUQUEÑO	
+football_066	football_teams	es	COLO COLO	
+football_067	football_teams	es	UNIVERSIDAD DE CHILE	
+football_068	football_teams	es	UNIVERSIDAD CATÓLICA	
+football_069	football_teams	es	COBRELOA	
+football_070	football_teams	es	PALESTINO	
+football_071	football_teams	es	UNIÓN ESPAÑOLA	
+football_072	football_teams	es	AUDAX ITALIANO	
+football_073	football_teams	es	EVERTON DE VIÑA DEL MAR	
+football_074	football_teams	es	HUACHIPATO	
+football_075	football_teams	es	ATLÉTICO NACIONAL	
+football_076	football_teams	es	MILLONARIOS	
+football_077	football_teams	es	AMÉRICA DE CALI	
+football_078	football_teams	es	DEPORTIVO CALI	
+football_079	football_teams	es	JUNIOR	
+football_080	football_teams	es	INDEPENDIENTE SANTA FE	
+football_081	football_teams	es	ONCE CALDAS	
+football_082	football_teams	es	DEPORTES TOLIMA	
+football_083	football_teams	es	INDEPENDIENTE MEDELLÍN	
+football_084	football_teams	es	ALIANZA LIMA	
+football_085	football_teams	es	UNIVERSITARIO	
+football_086	football_teams	es	SPORTING CRISTAL	
+football_087	football_teams	es	CIENCIANO	
+football_088	football_teams	es	MELGAR	
+football_089	football_teams	es	SPORT BOYS	
+football_090	football_teams	es	DEPORTIVO MUNICIPAL	
+football_091	football_teams	es	BARCELONA SC	
+football_092	football_teams	es	EMELEC	
+football_093	football_teams	es	LIGA DE QUITO	
+football_094	football_teams	es	INDEPENDIENTE DEL VALLE	
+football_095	football_teams	es	EL NACIONAL	
+football_096	football_teams	es	DEPORTIVO QUITO	
+football_097	football_teams	es	AUCAS	
+football_098	football_teams	es	BOLÍVAR	
+football_099	football_teams	es	THE STRONGEST	
+football_100	football_teams	es	JORGE WILSTERMANN	
+football_101	football_teams	es	CARACAS	
+football_102	football_teams	es	DEPORTIVO TÁCHIRA	
+football_103	football_teams	es	AMÉRICA	
+football_104	football_teams	es	CHIVAS GUADALAJARA	
+football_105	football_teams	es	CRUZ AZUL	
+football_106	football_teams	es	PUMAS UNAM	
+football_107	football_teams	es	MONTERREY	
+football_108	football_teams	es	TIGRES UANL	
+football_109	football_teams	es	INTER MIAMI	
+football_110	football_teams	es	LOS ANGELES GALAXY	
+football_111	football_teams	es	SEATTLE SOUNDERS	
+football_112	football_teams	es	NEW YORK CITY	
+football_113	football_teams	es	REAL MADRID	
+football_114	football_teams	es	BARCELONA	
+football_115	football_teams	es	ATLÉTICO DE MADRID	
+football_116	football_teams	es	ATHLETIC BILBAO	
+football_117	football_teams	es	SEVILLA	
+football_118	football_teams	es	VALENCIA	
+football_119	football_teams	es	VILLARREAL	
+football_120	football_teams	es	REAL SOCIEDAD	
+football_121	football_teams	es	REAL BETIS	
+football_122	football_teams	es	CELTA DE VIGO	
+football_123	football_teams	es	DEPORTIVO LA CORUÑA	
+football_124	football_teams	es	MÁLAGA	
+football_125	football_teams	es	MANCHESTER UNITED	
+football_126	football_teams	es	MANCHESTER CITY	
+football_127	football_teams	es	LIVERPOOL	
+football_128	football_teams	es	ARSENAL	
+football_129	football_teams	es	CHELSEA	
+football_130	football_teams	es	TOTTENHAM	
+football_131	football_teams	es	NEWCASTLE UNITED	
+football_132	football_teams	es	ASTON VILLA	
+football_133	football_teams	es	EVERTON	
+football_134	football_teams	es	WEST HAM	
+football_135	football_teams	es	LEICESTER CITY	
+football_136	football_teams	es	LEEDS UNITED	
+football_137	football_teams	es	NOTTINGHAM FOREST	
+football_138	football_teams	es	WOLVERHAMPTON	
+football_139	football_teams	es	JUVENTUS	
+football_140	football_teams	es	INTER	
+football_141	football_teams	es	MILAN	
+football_142	football_teams	es	ROMA	
+football_143	football_teams	es	LAZIO	
+football_144	football_teams	es	NAPOLI	
+football_145	football_teams	es	FIORENTINA	
+football_146	football_teams	es	ATALANTA	
+football_147	football_teams	es	TORINO	
+football_148	football_teams	es	BOLOGNA	
+football_149	football_teams	es	PARMA	
+football_150	football_teams	es	SAMPDORIA	
+football_151	football_teams	es	BAYERN MÚNICH	
+football_152	football_teams	es	BORUSSIA DORTMUND	
+football_153	football_teams	es	BAYER LEVERKUSEN	
+football_154	football_teams	es	RB LEIPZIG	
+football_155	football_teams	es	SCHALKE 04	
+football_156	football_teams	es	WERDER BREMEN	
+football_157	football_teams	es	EINTRACHT FRANKFURT	
+football_158	football_teams	es	STUTTGART	
+football_159	football_teams	es	HAMBURGO	
+football_160	football_teams	es	PARIS SAINT GERMAIN	
+football_161	football_teams	es	OLYMPIQUE DE MARSELLA	
+football_162	football_teams	es	OLYMPIQUE DE LYON	
+football_163	football_teams	es	MÓNACO	
+football_164	football_teams	es	LILLE	
+football_165	football_teams	es	NANTES	
+football_166	football_teams	es	BORDEAUX	
+football_167	football_teams	es	SAINT ÉTIENNE	
+football_168	football_teams	es	BENFICA	
+football_169	football_teams	es	PORTO	
+football_170	football_teams	es	SPORTING LISBOA	
+football_171	football_teams	es	AJAX	
+football_172	football_teams	es	PSV EINDHOVEN	
+football_173	football_teams	es	FEYENOORD	
+football_174	football_teams	es	CELTIC	
+football_175	football_teams	es	RANGERS	
+football_176	football_teams	es	ANDERLECHT	
+football_177	football_teams	es	BRUJAS	
+football_178	football_teams	es	GALATASARAY	
+football_179	football_teams	es	FENERBAHÇE	
+football_180	football_teams	es	OLYMPIACOS	
+football_001	football_teams	en	BOCA JUNIORS	
+football_002	football_teams	en	RIVER PLATE	
+football_003	football_teams	en	RACING CLUB	
+football_004	football_teams	en	INDEPENDIENTE	
+football_005	football_teams	en	SAN LORENZO	
+football_006	football_teams	en	VÉLEZ SARSFIELD	
+football_007	football_teams	en	HURACÁN	
+football_008	football_teams	en	ESTUDIANTES	
+football_009	football_teams	en	GIMNASIA LA PLATA	
+football_010	football_teams	en	ROSARIO CENTRAL	
+football_011	football_teams	en	NEWELL'S OLD BOYS	
+football_012	football_teams	en	ARGENTINOS JUNIORS	
+football_013	football_teams	en	TALLERES	
+football_014	football_teams	en	BELGRANO	
+football_015	football_teams	en	INSTITUTO	
+football_016	football_teams	en	LANÚS	
+football_017	football_teams	en	BANFIELD	
+football_018	football_teams	en	DEFENSA Y JUSTICIA	
+football_019	football_teams	en	TIGRE	
+football_020	football_teams	en	PLATENSE	
+football_021	football_teams	en	FERRO CARRIL OESTE	
+football_022	football_teams	en	CHACARITA JUNIORS	
+football_023	football_teams	en	QUILMES	
+football_024	football_teams	en	NUEVA CHICAGO	
+football_025	football_teams	en	ALL BOYS	
+football_026	football_teams	en	ATLANTA	
+football_027	football_teams	en	COLÓN	
+football_028	football_teams	en	UNIÓN DE SANTA FE	
+football_029	football_teams	en	GODOY CRUZ	
+football_030	football_teams	en	SAN MARTÍN DE TUCUMÁN	
+football_031	football_teams	en	ATLÉTICO TUCUMÁN	
+football_032	football_teams	en	CENTRAL CÓRDOBA	
+football_033	football_teams	en	SARMIENTO	
+football_034	football_teams	en	INDEPENDIENTE RIVADAVIA	
+football_035	football_teams	en	ALDOSIVI	
+football_036	football_teams	en	FLAMENGO	
+football_037	football_teams	en	FLUMINENSE	
+football_038	football_teams	en	VASCO DA GAMA	
+football_039	football_teams	en	BOTAFOGO	
+football_040	football_teams	en	CORINTHIANS	
+football_041	football_teams	en	PALMEIRAS	
+football_042	football_teams	en	SÃO PAULO	
+football_043	football_teams	en	SANTOS	
+football_044	football_teams	en	GRÊMIO	
+football_045	football_teams	en	INTERNACIONAL	
+football_046	football_teams	en	CRUZEIRO	
+football_047	football_teams	en	ATLÉTICO MINEIRO	
+football_048	football_teams	en	ATHLETICO PARANAENSE	
+football_049	football_teams	en	CORITIBA	
+football_050	football_teams	en	BAHIA	
+football_051	football_teams	en	SPORT RECIFE	
+football_052	football_teams	en	FORTALEZA	
+football_053	football_teams	en	CEARÁ	
+football_054	football_teams	en	PEÑAROL	
+football_055	football_teams	en	NACIONAL	
+football_056	football_teams	en	DEFENSOR SPORTING	
+football_057	football_teams	en	DANUBIO	
+football_058	football_teams	en	LIVERPOOL MONTEVIDEO	
+football_059	football_teams	en	MONTEVIDEO WANDERERS	
+football_060	football_teams	en	CERRO PORTEÑO	
+football_061	football_teams	en	OLIMPIA	
+football_062	football_teams	en	LIBERTAD	
+football_063	football_teams	en	GUARANÍ	
+football_064	football_teams	en	NACIONAL ASUNCIÓN	
+football_065	football_teams	en	SPORTIVO LUQUEÑO	
+football_066	football_teams	en	COLO COLO	
+football_067	football_teams	en	UNIVERSIDAD DE CHILE	
+football_068	football_teams	en	UNIVERSIDAD CATÓLICA	
+football_069	football_teams	en	COBRELOA	
+football_070	football_teams	en	PALESTINO	
+football_071	football_teams	en	UNIÓN ESPAÑOLA	
+football_072	football_teams	en	AUDAX ITALIANO	
+football_073	football_teams	en	EVERTON DE VIÑA DEL MAR	
+football_074	football_teams	en	HUACHIPATO	
+football_075	football_teams	en	ATLÉTICO NACIONAL	
+football_076	football_teams	en	MILLONARIOS	
+football_077	football_teams	en	AMÉRICA DE CALI	
+football_078	football_teams	en	DEPORTIVO CALI	
+football_079	football_teams	en	JUNIOR	
+football_080	football_teams	en	INDEPENDIENTE SANTA FE	
+football_081	football_teams	en	ONCE CALDAS	
+football_082	football_teams	en	DEPORTES TOLIMA	
+football_083	football_teams	en	INDEPENDIENTE MEDELLÍN	
+football_084	football_teams	en	ALIANZA LIMA	
+football_085	football_teams	en	UNIVERSITARIO	
+football_086	football_teams	en	SPORTING CRISTAL	
+football_087	football_teams	en	CIENCIANO	
+football_088	football_teams	en	MELGAR	
+football_089	football_teams	en	SPORT BOYS	
+football_090	football_teams	en	DEPORTIVO MUNICIPAL	
+football_091	football_teams	en	BARCELONA SC	
+football_092	football_teams	en	EMELEC	
+football_093	football_teams	en	LIGA DE QUITO	
+football_094	football_teams	en	INDEPENDIENTE DEL VALLE	
+football_095	football_teams	en	EL NACIONAL	
+football_096	football_teams	en	DEPORTIVO QUITO	
+football_097	football_teams	en	AUCAS	
+football_098	football_teams	en	BOLÍVAR	
+football_099	football_teams	en	THE STRONGEST	
+football_100	football_teams	en	JORGE WILSTERMANN	
+football_101	football_teams	en	CARACAS	
+football_102	football_teams	en	DEPORTIVO TÁCHIRA	
+football_103	football_teams	en	AMÉRICA	
+football_104	football_teams	en	CHIVAS GUADALAJARA	
+football_105	football_teams	en	CRUZ AZUL	
+football_106	football_teams	en	PUMAS UNAM	
+football_107	football_teams	en	MONTERREY	
+football_108	football_teams	en	TIGRES UANL	
+football_109	football_teams	en	INTER MIAMI	
+football_110	football_teams	en	LOS ANGELES GALAXY	
+football_111	football_teams	en	SEATTLE SOUNDERS	
+football_112	football_teams	en	NEW YORK CITY	
+football_113	football_teams	en	REAL MADRID	
+football_114	football_teams	en	BARCELONA	
+football_115	football_teams	en	ATLÉTICO DE MADRID	
+football_116	football_teams	en	ATHLETIC BILBAO	
+football_117	football_teams	en	SEVILLA	
+football_118	football_teams	en	VALENCIA	
+football_119	football_teams	en	VILLARREAL	
+football_120	football_teams	en	REAL SOCIEDAD	
+football_121	football_teams	en	REAL BETIS	
+football_122	football_teams	en	CELTA DE VIGO	
+football_123	football_teams	en	DEPORTIVO LA CORUÑA	
+football_124	football_teams	en	MÁLAGA	
+football_125	football_teams	en	MANCHESTER UNITED	
+football_126	football_teams	en	MANCHESTER CITY	
+football_127	football_teams	en	LIVERPOOL	
+football_128	football_teams	en	ARSENAL	
+football_129	football_teams	en	CHELSEA	
+football_130	football_teams	en	TOTTENHAM	
+football_131	football_teams	en	NEWCASTLE UNITED	
+football_132	football_teams	en	ASTON VILLA	
+football_133	football_teams	en	EVERTON	
+football_134	football_teams	en	WEST HAM	
+football_135	football_teams	en	LEICESTER CITY	
+football_136	football_teams	en	LEEDS UNITED	
+football_137	football_teams	en	NOTTINGHAM FOREST	
+football_138	football_teams	en	WOLVERHAMPTON	
+football_139	football_teams	en	JUVENTUS	
+football_140	football_teams	en	INTER	
+football_141	football_teams	en	MILAN	
+football_142	football_teams	en	ROMA	
+football_143	football_teams	en	LAZIO	
+football_144	football_teams	en	NAPOLI	
+football_145	football_teams	en	FIORENTINA	
+football_146	football_teams	en	ATALANTA	
+football_147	football_teams	en	TORINO	
+football_148	football_teams	en	BOLOGNA	
+football_149	football_teams	en	PARMA	
+football_150	football_teams	en	SAMPDORIA	
+football_151	football_teams	en	BAYERN MÚNICH	
+football_152	football_teams	en	BORUSSIA DORTMUND	
+football_153	football_teams	en	BAYER LEVERKUSEN	
+football_154	football_teams	en	RB LEIPZIG	
+football_155	football_teams	en	SCHALKE 04	
+football_156	football_teams	en	WERDER BREMEN	
+football_157	football_teams	en	EINTRACHT FRANKFURT	
+football_158	football_teams	en	STUTTGART	
+football_159	football_teams	en	HAMBURGO	
+football_160	football_teams	en	PARIS SAINT GERMAIN	
+football_161	football_teams	en	OLYMPIQUE DE MARSELLA	
+football_162	football_teams	en	OLYMPIQUE DE LYON	
+football_163	football_teams	en	MÓNACO	
+football_164	football_teams	en	LILLE	
+football_165	football_teams	en	NANTES	
+football_166	football_teams	en	BORDEAUX	
+football_167	football_teams	en	SAINT ÉTIENNE	
+football_168	football_teams	en	BENFICA	
+football_169	football_teams	en	PORTO	
+football_170	football_teams	en	SPORTING LISBOA	
+football_171	football_teams	en	AJAX	
+football_172	football_teams	en	PSV EINDHOVEN	
+football_173	football_teams	en	FEYENOORD	
+football_174	football_teams	en	CELTIC	
+football_175	football_teams	en	RANGERS	
+football_176	football_teams	en	ANDERLECHT	
+football_177	football_teams	en	BRUJAS	
+football_178	football_teams	en	GALATASARAY	
+football_179	football_teams	en	FENERBAHÇE	
+football_180	football_teams	en	OLYMPIACOS	
+movie_001	movies	es	EL PADRINO	THE GODFATHER
+movie_002	movies	es	EL PADRINO II	THE GODFATHER PART II
+movie_003	movies	es	CASABLANCA	
+movie_004	movies	es	PSICOSIS	PSYCHO
+movie_005	movies	es	VÉRTIGO	VERTIGO
+movie_006	movies	es	CIUDADANO KANE	CITIZEN KANE
+movie_007	movies	es	LO QUE EL VIENTO SE LLEVÓ	GONE WITH THE WIND
+movie_008	movies	es	BEN HUR	
+movie_009	movies	es	LAWRENCE DE ARABIA	LAWRENCE OF ARABIA
+movie_010	movies	es	DOCE HOMBRES EN PUGNA	12 ANGRY MEN
+movie_011	movies	es	CANTANDO BAJO LA LLUVIA	SINGIN' IN THE RAIN
+movie_012	movies	es	UNA EVA Y DOS ADANES	SOME LIKE IT HOT
+movie_013	movies	es	EL APARTAMENTO	THE APARTMENT
+movie_014	movies	es	TAXI DRIVER	
+movie_015	movies	es	TIBURÓN	JAWS
+movie_016	movies	es	ROCKY	
+movie_017	movies	es	APOCALYPSE NOW	
+movie_018	movies	es	EL RESPLANDOR	THE SHINING
+movie_019	movies	es	LA NARANJA MECÁNICA	A CLOCKWORK ORANGE
+movie_020	movies	es	CHINATOWN	
+movie_021	movies	es	TORO SALVAJE	RAGING BULL
+movie_022	movies	es	SCARFACE	
+movie_023	movies	es	LOS INTOCABLES	THE UNTOUCHABLES
+movie_024	movies	es	BUENOS MUCHACHOS	GOODFELLAS
+movie_025	movies	es	CASINO	
+movie_026	movies	es	ÉRASE UNA VEZ EN AMÉRICA	ONCE UPON A TIME IN AMERICA
+movie_027	movies	es	EL FRANCOTIRADOR	THE DEER HUNTER
+movie_028	movies	es	PLATOON	
+movie_029	movies	es	NACIDO PARA MATAR	FULL METAL JACKET
+movie_030	movies	es	RAIN MAN	
+movie_031	movies	es	VOLVER AL FUTURO	BACK TO THE FUTURE
+movie_032	movies	es	VOLVER AL FUTURO II	BACK TO THE FUTURE PART II
+movie_033	movies	es	LOS CAZAFANTASMAS	GHOSTBUSTERS
+movie_034	movies	es	GREMLINS	
+movie_035	movies	es	E.T. EL EXTRATERRESTRE	E.T. THE EXTRA TERRESTRIAL
+movie_036	movies	es	LOS GOONIES	THE GOONIES
+movie_037	movies	es	TOP GUN	
+movie_038	movies	es	COCODRILO DUNDEE	CROCODILE DUNDEE
+movie_039	movies	es	DURO DE MATAR	DIE HARD
+movie_040	movies	es	ARMA MORTAL	LETHAL WEAPON
+movie_041	movies	es	ROBOCOP	
+movie_042	movies	es	TERMINATOR	THE TERMINATOR
+movie_043	movies	es	TERMINATOR 2 EL JUICIO FINAL	TERMINATOR 2 JUDGMENT DAY
+movie_044	movies	es	ALIEN EL OCTAVO PASAJERO	ALIEN
+movie_045	movies	es	ALIENS EL REGRESO	ALIENS
+movie_046	movies	es	DEPREDADOR	PREDATOR
+movie_047	movies	es	EL SILENCIO DE LOS INOCENTES	THE SILENCE OF THE LAMBS
+movie_048	movies	es	SEVEN LOS SIETE PECADOS CAPITALES	SEVEN
+movie_049	movies	es	TIEMPOS VIOLENTOS	PULP FICTION
+movie_050	movies	es	PERROS DE LA CALLE	RESERVOIR DOGS
+movie_051	movies	es	FORREST GUMP	
+movie_052	movies	es	CORAZÓN VALIENTE	BRAVEHEART
+movie_053	movies	es	GLADIADOR	GLADIATOR
+movie_054	movies	es	RESCATANDO AL SOLDADO RYAN	SAVING PRIVATE RYAN
+movie_055	movies	es	LA LISTA DE SCHINDLER	SCHINDLER'S LIST
+movie_056	movies	es	EL SHOW DE TRUMAN	THE TRUMAN SHOW
+movie_057	movies	es	MILAGROS INESPERADOS	THE GREEN MILE
+movie_058	movies	es	SEXTO SENTIDO	THE SIXTH SENSE
+movie_059	movies	es	BELLEZA AMERICANA	AMERICAN BEAUTY
+movie_060	movies	es	EL CLUB DE LA PELEA	FIGHT CLUB
+movie_061	movies	es	EL GRAN LEBOWSKI	THE BIG LEBOWSKI
+movie_062	movies	es	FARGO	
+movie_063	movies	es	FUEGO CONTRA FUEGO	HEAT
+movie_064	movies	es	LOS SOSPECHOSOS DE SIEMPRE	THE USUAL SUSPECTS
+movie_065	movies	es	LA ROCA	THE ROCK
+movie_066	movies	es	CON AIR	
+movie_067	movies	es	MÁXIMA VELOCIDAD	SPEED
+movie_068	movies	es	EL FUGITIVO	THE FUGITIVE
+movie_069	movies	es	MISIÓN IMPOSIBLE	MISSION IMPOSSIBLE
+movie_070	movies	es	DÍA DE LA INDEPENDENCIA	INDEPENDENCE DAY
+movie_071	movies	es	ARMAGEDDON	
+movie_072	movies	es	IMPACTO PROFUNDO	DEEP IMPACT
+movie_073	movies	es	HOMBRES DE NEGRO	MEN IN BLACK
+movie_074	movies	es	JURASSIC PARK	
+movie_075	movies	es	TITANIC	
+movie_076	movies	es	MENTIRAS VERDADERAS	TRUE LIES
+movie_077	movies	es	EL GUARDAESPALDAS	THE BODYGUARD
+movie_078	movies	es	MUJER BONITA	PRETTY WOMAN
+movie_079	movies	es	GHOST LA SOMBRA DEL AMOR	GHOST
+movie_080	movies	es	MATRIX	THE MATRIX
+movie_081	movies	es	MATRIX RECARGADO	THE MATRIX RELOADED
+movie_082	movies	es	STAR WARS	
+movie_083	movies	es	EL IMPERIO CONTRAATACA	THE EMPIRE STRIKES BACK
+movie_084	movies	es	EL RETORNO DEL JEDI	RETURN OF THE JEDI
+movie_085	movies	es	LA AMENAZA FANTASMA	THE PHANTOM MENACE
+movie_086	movies	es	EL ATAQUE DE LOS CLONES	ATTACK OF THE CLONES
+movie_087	movies	es	LA VENGANZA DE LOS SITH	REVENGE OF THE SITH
+movie_088	movies	es	ROGUE ONE	
+movie_089	movies	es	EL DESPERTAR DE LA FUERZA	THE FORCE AWAKENS
+movie_090	movies	es	BLADE RUNNER	
+movie_091	movies	es	BLADE RUNNER 2049	
+movie_092	movies	es	2001 ODISEA DEL ESPACIO	2001 A SPACE ODYSSEY
+movie_093	movies	es	DUNA	DUNE
+movie_094	movies	es	DUNA PARTE DOS	DUNE PART TWO
+movie_095	movies	es	INTERESTELAR	INTERSTELLAR
+movie_096	movies	es	EL ORIGEN	INCEPTION
+movie_097	movies	es	GRAVEDAD	GRAVITY
+movie_098	movies	es	MISIÓN RESCATE	THE MARTIAN
+movie_099	movies	es	CONTACTO	CONTACT
+movie_100	movies	es	MINORITY REPORT	
+movie_101	movies	es	YO ROBOT	I ROBOT
+movie_102	movies	es	EX MACHINA	
+movie_103	movies	es	EL QUINTO ELEMENTO	THE FIFTH ELEMENT
+movie_104	movies	es	DOCE MONOS	TWELVE MONKEYS
+movie_105	movies	es	EL PLANETA DE LOS SIMIOS	PLANET OF THE APES
+movie_106	movies	es	AVATAR	
+movie_107	movies	es	AVATAR EL CAMINO DEL AGUA	AVATAR THE WAY OF WATER
+movie_108	movies	es	EL SEÑOR DE LOS ANILLOS LA COMUNIDAD DEL ANILLO	THE LORD OF THE RINGS THE FELLOWSHIP OF THE RING
+movie_109	movies	es	EL SEÑOR DE LOS ANILLOS LAS DOS TORRES	THE LORD OF THE RINGS THE TWO TOWERS
+movie_110	movies	es	EL SEÑOR DE LOS ANILLOS EL RETORNO DEL REY	THE LORD OF THE RINGS THE RETURN OF THE KING
+movie_111	movies	es	EL HOBBIT UN VIAJE INESPERADO	THE HOBBIT AN UNEXPECTED JOURNEY
+movie_112	movies	es	HARRY POTTER Y EL CÁLIZ DE FUEGO	HARRY POTTER AND THE GOBLET OF FIRE
+movie_113	movies	es	HARRY POTTER Y LA PIEDRA FILOSOFAL	HARRY POTTER AND THE PHILOSOPHER'S STONE
+movie_114	movies	es	HARRY POTTER Y LA CÁMARA SECRETA	HARRY POTTER AND THE CHAMBER OF SECRETS
+movie_115	movies	es	HARRY POTTER Y EL PRISIONERO DE AZKABAN	HARRY POTTER AND THE PRISONER OF AZKABAN
+movie_116	movies	es	LAS CRÓNICAS DE NARNIA	THE CHRONICLES OF NARNIA
+movie_117	movies	es	PIRATAS DEL CARIBE LA MALDICIÓN DEL PERLA NEGRA	PIRATES OF THE CARIBBEAN THE CURSE OF THE BLACK PEARL
+movie_118	movies	es	EL LABERINTO DEL FAUNO	PAN'S LABYRINTH
+movie_119	movies	es	BATMAN	
+movie_120	movies	es	BATMAN REGRESA	BATMAN RETURNS
+movie_121	movies	es	BATMAN INICIA	BATMAN BEGINS
+movie_122	movies	es	BATMAN EL CABALLERO DE LA NOCHE	THE DARK KNIGHT
+movie_123	movies	es	THE BATMAN	
+movie_124	movies	es	SUPERMAN	
+movie_125	movies	es	SPIDER MAN	
+movie_126	movies	es	SPIDER MAN 2	
+movie_127	movies	es	IRON MAN	
+movie_128	movies	es	LOS VENGADORES	THE AVENGERS
+movie_129	movies	es	AVENGERS INFINITY WAR	
+movie_130	movies	es	AVENGERS ENDGAME	
+movie_131	movies	es	CAPITÁN AMÉRICA EL PRIMER VENGADOR	CAPTAIN AMERICA THE FIRST AVENGER
+movie_132	movies	es	GUARDIANES DE LA GALAXIA	GUARDIANS OF THE GALAXY
+movie_133	movies	es	PANTERA NEGRA	BLACK PANTHER
+movie_134	movies	es	DEADPOOL	
+movie_135	movies	es	LOGAN	
+movie_136	movies	es	X MEN	
+movie_137	movies	es	WATCHMEN	
+movie_138	movies	es	JOKER	
+movie_139	movies	es	SIN CONTROL JOHN WICK	JOHN WICK
+movie_140	movies	es	KILL BILL	
+movie_141	movies	es	MAD MAX	
+movie_142	movies	es	MAD MAX FURIA EN EL CAMINO	MAD MAX FURY ROAD
+movie_143	movies	es	RAMBO	
+movie_144	movies	es	COMANDO	COMMANDO
+movie_145	movies	es	ROCKY IV	
+movie_146	movies	es	CREED CORAZÓN DE CAMPEÓN	CREED
+movie_147	movies	es	BÚSQUEDA IMPLACABLE	TAKEN
+movie_148	movies	es	EL TRANSPORTADOR	THE TRANSPORTER
+movie_149	movies	es	TOY STORY	
+movie_150	movies	es	TOY STORY 2	
+movie_151	movies	es	TOY STORY 3	
+movie_152	movies	es	BUSCANDO A NEMO	FINDING NEMO
+movie_153	movies	es	LOS INCREÍBLES	THE INCREDIBLES
+movie_154	movies	es	RATATOUILLE	
+movie_155	movies	es	WALL E	
+movie_156	movies	es	UP UNA AVENTURA DE ALTURA	UP
+movie_157	movies	es	COCO	
+movie_158	movies	es	INTENSAMENTE	INSIDE OUT
+movie_159	movies	es	MONSTERS INC	
+movie_160	movies	es	CARS	
+movie_161	movies	es	SHREK	
+movie_162	movies	es	SHREK 2	
+movie_163	movies	es	MADAGASCAR	
+movie_164	movies	es	KUNG FU PANDA	
+movie_165	movies	es	CÓMO ENTRENAR A TU DRAGÓN	HOW TO TRAIN YOUR DRAGON
+movie_166	movies	es	MI VILLANO FAVORITO	DESPICABLE ME
+movie_167	movies	es	LA ERA DE HIELO	ICE AGE
+movie_168	movies	es	RIO	
+movie_169	movies	es	EL REY LEÓN	THE LION KING
+movie_170	movies	es	ALADDÍN	ALADDIN
+movie_171	movies	es	LA BELLA Y LA BESTIA	BEAUTY AND THE BEAST
+movie_172	movies	es	MULÁN	MULAN
+movie_173	movies	es	TARZÁN	TARZAN
+movie_174	movies	es	FROZEN	
+movie_175	movies	es	MOANA	
+movie_176	movies	es	ENCANTO	
+movie_177	movies	es	ZOOTOPIA	
+movie_178	movies	es	LILO Y STITCH	LILO AND STITCH
+movie_179	movies	es	MI VECINO TOTORO	MY NEIGHBOR TOTORO
+movie_180	movies	es	EL VIAJE DE CHIHIRO	SPIRITED AWAY
+movie_181	movies	es	MI POBRE ANGELITO	HOME ALONE
+movie_182	movies	es	UNA NOCHE EN EL MUSEO	NIGHT AT THE MUSEUM
+movie_183	movies	es	¿QUÉ PASÓ AYER?	THE HANGOVER
+movie_184	movies	es	TONTO Y RETONTO	DUMB AND DUMBER
+movie_185	movies	es	LA MÁSCARA	THE MASK
+movie_186	movies	es	ACE VENTURA DETECTIVE DE MASCOTAS	ACE VENTURA PET DETECTIVE
+movie_187	movies	es	TODOPODEROSO	BRUCE ALMIGHTY
+movie_188	movies	es	MENTIROSO MENTIROSO	LIAR LIAR
+movie_189	movies	es	CLICK	
+movie_190	movies	es	ZOOLANDER	
+movie_191	movies	es	EL DIARIO DE BRIDGET JONES	BRIDGET JONES'S DIARY
+movie_192	movies	es	UN LUGAR LLAMADO NOTTING HILL	NOTTING HILL
+movie_193	movies	es	REALMENTE AMOR	LOVE ACTUALLY
+movie_194	movies	es	CUANDO HARRY CONOCIÓ A SALLY	WHEN HARRY MET SALLY
+movie_195	movies	es	DIARIO DE UNA PASIÓN	THE NOTEBOOK
+movie_196	movies	es	LA LA LAND	
+movie_197	movies	es	MUJERES AL BORDE DE UN ATAQUE DE NERVIOS	WOMEN ON THE VERGE OF A NERVOUS BREAKDOWN
+movie_198	movies	es	EL DISCURSO DEL REY	THE KING'S SPEECH
+movie_199	movies	es	UNA MENTE BRILLANTE	A BEAUTIFUL MIND
+movie_200	movies	es	EN BUSCA DE LA FELICIDAD	THE PURSUIT OF HAPPYNESS
+movie_201	movies	es	NÁUFRAGO	CAST AWAY
+movie_202	movies	es	EL CURIOSO CASO DE BENJAMIN BUTTON	THE CURIOUS CASE OF BENJAMIN BUTTON
+movie_203	movies	es	EL EXORCISTA	THE EXORCIST
+movie_204	movies	es	HALLOWEEN	
+movie_205	movies	es	VIERNES 13	FRIDAY THE 13TH
+movie_206	movies	es	PESADILLA EN LO PROFUNDO DE LA NOCHE	A NIGHTMARE ON ELM STREET
+movie_207	movies	es	SCREAM	
+movie_208	movies	es	EL ARO	THE RING
+movie_209	movies	es	EL CONJURO	THE CONJURING
+movie_210	movies	es	LA NOCHE DEL DEMONIO	INSIDIOUS
+movie_211	movies	es	ACTIVIDAD PARANORMAL	PARANORMAL ACTIVITY
+movie_212	movies	es	REC	
+movie_213	movies	es	EL PROYECTO BLAIR WITCH	THE BLAIR WITCH PROJECT
+movie_214	movies	es	NO RESPIRES	DON'T BREATHE
+movie_215	movies	es	HUYE	GET OUT
+movie_216	movies	es	NOSOTROS	US
+movie_217	movies	es	MIDSOMMAR	
+movie_218	movies	es	EL LEGADO DEL DIABLO	HEREDITARY
+movie_219	movies	es	UN LUGAR EN SILENCIO	A QUIET PLACE
+movie_220	movies	es	IT	
+movie_221	movies	es	CARRIE	
+movie_222	movies	es	MISERY	
+movie_223	movies	es	LOS INFILTRADOS	THE DEPARTED
+movie_224	movies	es	SICARIO	
+movie_225	movies	es	ZODIACO	ZODIAC
+movie_226	movies	es	LA SOSPECHA	PRISONERS
+movie_227	movies	es	LA ISLA SINIESTRA	SHUTTER ISLAND
+movie_228	movies	es	EL SECRETO DE SUS OJOS	THE SECRET IN THEIR EYES
+movie_229	movies	es	ENTRE NAVAJAS Y SECRETOS	KNIVES OUT
+movie_230	movies	es	PERDIDA	GONE GIRL
+movie_231	movies	es	MEMENTO	
+movie_232	movies	es	EL GRAN TRUCO	THE PRESTIGE
+movie_233	movies	es	NUEVE REINAS	NINE QUEENS
+movie_234	movies	es	RELATOS SALVAJES	WILD TALES
+movie_235	movies	es	ESPERANDO LA CARROZA	WAITING FOR THE HEARSE
+movie_236	movies	es	EL HIJO DE LA NOVIA	SON OF THE BRIDE
+movie_237	movies	es	UN CUENTO CHINO	CHINESE TAKE AWAY
+movie_238	movies	es	LA HISTORIA OFICIAL	THE OFFICIAL STORY
+movie_239	movies	es	METEGOL	UNDERDOGS;THE UNBEATABLES;FOOSBALL
+movie_240	movies	es	EL CLAN	THE CLAN
+movie_241	movies	es	EL ÁNGEL	EL ANGEL
+movie_242	movies	es	TIEMPO DE VALIENTES	ON PROBATION
+movie_243	movies	es	TESIS SOBRE UN HOMICIDIO	THESIS ON A HOMICIDE
+movie_244	movies	es	AMORES PERROS	
+movie_245	movies	es	Y TU MAMÁ TAMBIÉN	
+movie_246	movies	es	ROMA	
+movie_247	movies	es	CIUDAD DE DIOS	CITY OF GOD
+movie_248	movies	es	TODO SOBRE MI MADRE	ALL ABOUT MY MOTHER
+movie_249	movies	es	MAR ADENTRO	THE SEA INSIDE
+movie_250	movies	es	EL ORFANATO	THE ORPHANAGE
+movie_001	movies	en	THE GODFATHER	EL PADRINO
+movie_002	movies	en	THE GODFATHER PART II	EL PADRINO II
+movie_003	movies	en	CASABLANCA	
+movie_004	movies	en	PSYCHO	PSICOSIS
+movie_005	movies	en	VERTIGO	VÉRTIGO
+movie_006	movies	en	CITIZEN KANE	CIUDADANO KANE
+movie_007	movies	en	GONE WITH THE WIND	LO QUE EL VIENTO SE LLEVÓ
+movie_008	movies	en	BEN HUR	
+movie_009	movies	en	LAWRENCE OF ARABIA	LAWRENCE DE ARABIA
+movie_010	movies	en	12 ANGRY MEN	DOCE HOMBRES EN PUGNA
+movie_011	movies	en	SINGIN' IN THE RAIN	CANTANDO BAJO LA LLUVIA
+movie_012	movies	en	SOME LIKE IT HOT	UNA EVA Y DOS ADANES
+movie_013	movies	en	THE APARTMENT	EL APARTAMENTO
+movie_014	movies	en	TAXI DRIVER	
+movie_015	movies	en	JAWS	TIBURÓN
+movie_016	movies	en	ROCKY	
+movie_017	movies	en	APOCALYPSE NOW	
+movie_018	movies	en	THE SHINING	EL RESPLANDOR
+movie_019	movies	en	A CLOCKWORK ORANGE	LA NARANJA MECÁNICA
+movie_020	movies	en	CHINATOWN	
+movie_021	movies	en	RAGING BULL	TORO SALVAJE
+movie_022	movies	en	SCARFACE	
+movie_023	movies	en	THE UNTOUCHABLES	LOS INTOCABLES
+movie_024	movies	en	GOODFELLAS	BUENOS MUCHACHOS
+movie_025	movies	en	CASINO	
+movie_026	movies	en	ONCE UPON A TIME IN AMERICA	ÉRASE UNA VEZ EN AMÉRICA
+movie_027	movies	en	THE DEER HUNTER	EL FRANCOTIRADOR
+movie_028	movies	en	PLATOON	
+movie_029	movies	en	FULL METAL JACKET	NACIDO PARA MATAR
+movie_030	movies	en	RAIN MAN	
+movie_031	movies	en	BACK TO THE FUTURE	VOLVER AL FUTURO
+movie_032	movies	en	BACK TO THE FUTURE PART II	VOLVER AL FUTURO II
+movie_033	movies	en	GHOSTBUSTERS	LOS CAZAFANTASMAS
+movie_034	movies	en	GREMLINS	
+movie_035	movies	en	E.T. THE EXTRA TERRESTRIAL	E.T. EL EXTRATERRESTRE
+movie_036	movies	en	THE GOONIES	LOS GOONIES
+movie_037	movies	en	TOP GUN	
+movie_038	movies	en	CROCODILE DUNDEE	COCODRILO DUNDEE
+movie_039	movies	en	DIE HARD	DURO DE MATAR
+movie_040	movies	en	LETHAL WEAPON	ARMA MORTAL
+movie_041	movies	en	ROBOCOP	
+movie_042	movies	en	THE TERMINATOR	TERMINATOR
+movie_043	movies	en	TERMINATOR 2 JUDGMENT DAY	TERMINATOR 2 EL JUICIO FINAL
+movie_044	movies	en	ALIEN	ALIEN EL OCTAVO PASAJERO
+movie_045	movies	en	ALIENS	ALIENS EL REGRESO
+movie_046	movies	en	PREDATOR	DEPREDADOR
+movie_047	movies	en	THE SILENCE OF THE LAMBS	EL SILENCIO DE LOS INOCENTES
+movie_048	movies	en	SEVEN	SEVEN LOS SIETE PECADOS CAPITALES
+movie_049	movies	en	PULP FICTION	TIEMPOS VIOLENTOS
+movie_050	movies	en	RESERVOIR DOGS	PERROS DE LA CALLE
+movie_051	movies	en	FORREST GUMP	
+movie_052	movies	en	BRAVEHEART	CORAZÓN VALIENTE
+movie_053	movies	en	GLADIATOR	GLADIADOR
+movie_054	movies	en	SAVING PRIVATE RYAN	RESCATANDO AL SOLDADO RYAN
+movie_055	movies	en	SCHINDLER'S LIST	LA LISTA DE SCHINDLER
+movie_056	movies	en	THE TRUMAN SHOW	EL SHOW DE TRUMAN
+movie_057	movies	en	THE GREEN MILE	MILAGROS INESPERADOS
+movie_058	movies	en	THE SIXTH SENSE	SEXTO SENTIDO
+movie_059	movies	en	AMERICAN BEAUTY	BELLEZA AMERICANA
+movie_060	movies	en	FIGHT CLUB	EL CLUB DE LA PELEA
+movie_061	movies	en	THE BIG LEBOWSKI	EL GRAN LEBOWSKI
+movie_062	movies	en	FARGO	
+movie_063	movies	en	HEAT	FUEGO CONTRA FUEGO
+movie_064	movies	en	THE USUAL SUSPECTS	LOS SOSPECHOSOS DE SIEMPRE
+movie_065	movies	en	THE ROCK	LA ROCA
+movie_066	movies	en	CON AIR	
+movie_067	movies	en	SPEED	MÁXIMA VELOCIDAD
+movie_068	movies	en	THE FUGITIVE	EL FUGITIVO
+movie_069	movies	en	MISSION IMPOSSIBLE	MISIÓN IMPOSIBLE
+movie_070	movies	en	INDEPENDENCE DAY	DÍA DE LA INDEPENDENCIA
+movie_071	movies	en	ARMAGEDDON	
+movie_072	movies	en	DEEP IMPACT	IMPACTO PROFUNDO
+movie_073	movies	en	MEN IN BLACK	HOMBRES DE NEGRO
+movie_074	movies	en	JURASSIC PARK	
+movie_075	movies	en	TITANIC	
+movie_076	movies	en	TRUE LIES	MENTIRAS VERDADERAS
+movie_077	movies	en	THE BODYGUARD	EL GUARDAESPALDAS
+movie_078	movies	en	PRETTY WOMAN	MUJER BONITA
+movie_079	movies	en	GHOST	GHOST LA SOMBRA DEL AMOR
+movie_080	movies	en	THE MATRIX	MATRIX
+movie_081	movies	en	THE MATRIX RELOADED	MATRIX RECARGADO
+movie_082	movies	en	STAR WARS	
+movie_083	movies	en	THE EMPIRE STRIKES BACK	EL IMPERIO CONTRAATACA
+movie_084	movies	en	RETURN OF THE JEDI	EL RETORNO DEL JEDI
+movie_085	movies	en	THE PHANTOM MENACE	LA AMENAZA FANTASMA
+movie_086	movies	en	ATTACK OF THE CLONES	EL ATAQUE DE LOS CLONES
+movie_087	movies	en	REVENGE OF THE SITH	LA VENGANZA DE LOS SITH
+movie_088	movies	en	ROGUE ONE	
+movie_089	movies	en	THE FORCE AWAKENS	EL DESPERTAR DE LA FUERZA
+movie_090	movies	en	BLADE RUNNER	
+movie_091	movies	en	BLADE RUNNER 2049	
+movie_092	movies	en	2001 A SPACE ODYSSEY	2001 ODISEA DEL ESPACIO
+movie_093	movies	en	DUNE	DUNA
+movie_094	movies	en	DUNE PART TWO	DUNA PARTE DOS
+movie_095	movies	en	INTERSTELLAR	INTERESTELAR
+movie_096	movies	en	INCEPTION	EL ORIGEN
+movie_097	movies	en	GRAVITY	GRAVEDAD
+movie_098	movies	en	THE MARTIAN	MISIÓN RESCATE
+movie_099	movies	en	CONTACT	CONTACTO
+movie_100	movies	en	MINORITY REPORT	
+movie_101	movies	en	I ROBOT	YO ROBOT
+movie_102	movies	en	EX MACHINA	
+movie_103	movies	en	THE FIFTH ELEMENT	EL QUINTO ELEMENTO
+movie_104	movies	en	TWELVE MONKEYS	DOCE MONOS
+movie_105	movies	en	PLANET OF THE APES	EL PLANETA DE LOS SIMIOS
+movie_106	movies	en	AVATAR	
+movie_107	movies	en	AVATAR THE WAY OF WATER	AVATAR EL CAMINO DEL AGUA
+movie_108	movies	en	THE LORD OF THE RINGS THE FELLOWSHIP OF THE RING	EL SEÑOR DE LOS ANILLOS LA COMUNIDAD DEL ANILLO
+movie_109	movies	en	THE LORD OF THE RINGS THE TWO TOWERS	EL SEÑOR DE LOS ANILLOS LAS DOS TORRES
+movie_110	movies	en	THE LORD OF THE RINGS THE RETURN OF THE KING	EL SEÑOR DE LOS ANILLOS EL RETORNO DEL REY
+movie_111	movies	en	THE HOBBIT AN UNEXPECTED JOURNEY	EL HOBBIT UN VIAJE INESPERADO
+movie_112	movies	en	HARRY POTTER AND THE GOBLET OF FIRE	HARRY POTTER Y EL CÁLIZ DE FUEGO
+movie_113	movies	en	HARRY POTTER AND THE PHILOSOPHER'S STONE	HARRY POTTER Y LA PIEDRA FILOSOFAL;HARRY POTTER AND THE SORCERER'S STONE
+movie_114	movies	en	HARRY POTTER AND THE CHAMBER OF SECRETS	HARRY POTTER Y LA CÁMARA SECRETA
+movie_115	movies	en	HARRY POTTER AND THE PRISONER OF AZKABAN	HARRY POTTER Y EL PRISIONERO DE AZKABAN
+movie_116	movies	en	THE CHRONICLES OF NARNIA	LAS CRÓNICAS DE NARNIA
+movie_117	movies	en	PIRATES OF THE CARIBBEAN THE CURSE OF THE BLACK PEARL	PIRATAS DEL CARIBE LA MALDICIÓN DEL PERLA NEGRA
+movie_118	movies	en	PAN'S LABYRINTH	EL LABERINTO DEL FAUNO
+movie_119	movies	en	BATMAN	
+movie_120	movies	en	BATMAN RETURNS	BATMAN REGRESA
+movie_121	movies	en	BATMAN BEGINS	BATMAN INICIA
+movie_122	movies	en	THE DARK KNIGHT	BATMAN EL CABALLERO DE LA NOCHE
+movie_123	movies	en	THE BATMAN	
+movie_124	movies	en	SUPERMAN	
+movie_125	movies	en	SPIDER MAN	
+movie_126	movies	en	SPIDER MAN 2	
+movie_127	movies	en	IRON MAN	
+movie_128	movies	en	THE AVENGERS	LOS VENGADORES
+movie_129	movies	en	AVENGERS INFINITY WAR	
+movie_130	movies	en	AVENGERS ENDGAME	
+movie_131	movies	en	CAPTAIN AMERICA THE FIRST AVENGER	CAPITÁN AMÉRICA EL PRIMER VENGADOR
+movie_132	movies	en	GUARDIANS OF THE GALAXY	GUARDIANES DE LA GALAXIA
+movie_133	movies	en	BLACK PANTHER	PANTERA NEGRA
+movie_134	movies	en	DEADPOOL	
+movie_135	movies	en	LOGAN	
+movie_136	movies	en	X MEN	
+movie_137	movies	en	WATCHMEN	
+movie_138	movies	en	JOKER	
+movie_139	movies	en	JOHN WICK	SIN CONTROL JOHN WICK
+movie_140	movies	en	KILL BILL	
+movie_141	movies	en	MAD MAX	
+movie_142	movies	en	MAD MAX FURY ROAD	MAD MAX FURIA EN EL CAMINO
+movie_143	movies	en	RAMBO	
+movie_144	movies	en	COMMANDO	COMANDO
+movie_145	movies	en	ROCKY IV	
+movie_146	movies	en	CREED	CREED CORAZÓN DE CAMPEÓN
+movie_147	movies	en	TAKEN	BÚSQUEDA IMPLACABLE
+movie_148	movies	en	THE TRANSPORTER	EL TRANSPORTADOR
+movie_149	movies	en	TOY STORY	
+movie_150	movies	en	TOY STORY 2	
+movie_151	movies	en	TOY STORY 3	
+movie_152	movies	en	FINDING NEMO	BUSCANDO A NEMO
+movie_153	movies	en	THE INCREDIBLES	LOS INCREÍBLES
+movie_154	movies	en	RATATOUILLE	
+movie_155	movies	en	WALL E	
+movie_156	movies	en	UP	UP UNA AVENTURA DE ALTURA
+movie_157	movies	en	COCO	
+movie_158	movies	en	INSIDE OUT	INTENSAMENTE
+movie_159	movies	en	MONSTERS INC	
+movie_160	movies	en	CARS	
+movie_161	movies	en	SHREK	
+movie_162	movies	en	SHREK 2	
+movie_163	movies	en	MADAGASCAR	
+movie_164	movies	en	KUNG FU PANDA	
+movie_165	movies	en	HOW TO TRAIN YOUR DRAGON	CÓMO ENTRENAR A TU DRAGÓN
+movie_166	movies	en	DESPICABLE ME	MI VILLANO FAVORITO
+movie_167	movies	en	ICE AGE	LA ERA DE HIELO
+movie_168	movies	en	RIO	
+movie_169	movies	en	THE LION KING	EL REY LEÓN
+movie_170	movies	en	ALADDIN	ALADDÍN
+movie_171	movies	en	BEAUTY AND THE BEAST	LA BELLA Y LA BESTIA
+movie_172	movies	en	MULAN	MULÁN
+movie_173	movies	en	TARZAN	TARZÁN
+movie_174	movies	en	FROZEN	
+movie_175	movies	en	MOANA	
+movie_176	movies	en	ENCANTO	
+movie_177	movies	en	ZOOTOPIA	
+movie_178	movies	en	LILO AND STITCH	LILO Y STITCH
+movie_179	movies	en	MY NEIGHBOR TOTORO	MI VECINO TOTORO
+movie_180	movies	en	SPIRITED AWAY	EL VIAJE DE CHIHIRO
+movie_181	movies	en	HOME ALONE	MI POBRE ANGELITO
+movie_182	movies	en	NIGHT AT THE MUSEUM	UNA NOCHE EN EL MUSEO
+movie_183	movies	en	THE HANGOVER	¿QUÉ PASÓ AYER?
+movie_184	movies	en	DUMB AND DUMBER	TONTO Y RETONTO
+movie_185	movies	en	THE MASK	LA MÁSCARA
+movie_186	movies	en	ACE VENTURA PET DETECTIVE	ACE VENTURA DETECTIVE DE MASCOTAS
+movie_187	movies	en	BRUCE ALMIGHTY	TODOPODEROSO
+movie_188	movies	en	LIAR LIAR	MENTIROSO MENTIROSO
+movie_189	movies	en	CLICK	
+movie_190	movies	en	ZOOLANDER	
+movie_191	movies	en	BRIDGET JONES'S DIARY	EL DIARIO DE BRIDGET JONES
+movie_192	movies	en	NOTTING HILL	UN LUGAR LLAMADO NOTTING HILL
+movie_193	movies	en	LOVE ACTUALLY	REALMENTE AMOR
+movie_194	movies	en	WHEN HARRY MET SALLY	CUANDO HARRY CONOCIÓ A SALLY
+movie_195	movies	en	THE NOTEBOOK	DIARIO DE UNA PASIÓN
+movie_196	movies	en	LA LA LAND	
+movie_197	movies	en	WOMEN ON THE VERGE OF A NERVOUS BREAKDOWN	MUJERES AL BORDE DE UN ATAQUE DE NERVIOS
+movie_198	movies	en	THE KING'S SPEECH	EL DISCURSO DEL REY
+movie_199	movies	en	A BEAUTIFUL MIND	UNA MENTE BRILLANTE
+movie_200	movies	en	THE PURSUIT OF HAPPYNESS	EN BUSCA DE LA FELICIDAD
+movie_201	movies	en	CAST AWAY	NÁUFRAGO
+movie_202	movies	en	THE CURIOUS CASE OF BENJAMIN BUTTON	EL CURIOSO CASO DE BENJAMIN BUTTON
+movie_203	movies	en	THE EXORCIST	EL EXORCISTA
+movie_204	movies	en	HALLOWEEN	
+movie_205	movies	en	FRIDAY THE 13TH	VIERNES 13
+movie_206	movies	en	A NIGHTMARE ON ELM STREET	PESADILLA EN LO PROFUNDO DE LA NOCHE
+movie_207	movies	en	SCREAM	
+movie_208	movies	en	THE RING	EL ARO
+movie_209	movies	en	THE CONJURING	EL CONJURO
+movie_210	movies	en	INSIDIOUS	LA NOCHE DEL DEMONIO
+movie_211	movies	en	PARANORMAL ACTIVITY	ACTIVIDAD PARANORMAL
+movie_212	movies	en	REC	
+movie_213	movies	en	THE BLAIR WITCH PROJECT	EL PROYECTO BLAIR WITCH
+movie_214	movies	en	DON'T BREATHE	NO RESPIRES
+movie_215	movies	en	GET OUT	HUYE
+movie_216	movies	en	US	NOSOTROS
+movie_217	movies	en	MIDSOMMAR	
+movie_218	movies	en	HEREDITARY	EL LEGADO DEL DIABLO
+movie_219	movies	en	A QUIET PLACE	UN LUGAR EN SILENCIO
+movie_220	movies	en	IT	
+movie_221	movies	en	CARRIE	
+movie_222	movies	en	MISERY	
+movie_223	movies	en	THE DEPARTED	LOS INFILTRADOS
+movie_224	movies	en	SICARIO	
+movie_225	movies	en	ZODIAC	ZODIACO
+movie_226	movies	en	PRISONERS	LA SOSPECHA
+movie_227	movies	en	SHUTTER ISLAND	LA ISLA SINIESTRA
+movie_228	movies	en	THE SECRET IN THEIR EYES	EL SECRETO DE SUS OJOS
+movie_229	movies	en	KNIVES OUT	ENTRE NAVAJAS Y SECRETOS
+movie_230	movies	en	GONE GIRL	PERDIDA
+movie_231	movies	en	MEMENTO	
+movie_232	movies	en	THE PRESTIGE	EL GRAN TRUCO
+movie_233	movies	en	NINE QUEENS	NUEVE REINAS
+movie_234	movies	en	WILD TALES	RELATOS SALVAJES
+movie_235	movies	en	WAITING FOR THE HEARSE	ESPERANDO LA CARROZA
+movie_236	movies	en	SON OF THE BRIDE	EL HIJO DE LA NOVIA
+movie_237	movies	en	CHINESE TAKE AWAY	UN CUENTO CHINO
+movie_238	movies	en	THE OFFICIAL STORY	LA HISTORIA OFICIAL
+movie_239	movies	en	UNDERDOGS	METEGOL;THE UNBEATABLES;FOOSBALL
+movie_240	movies	en	THE CLAN	EL CLAN
+movie_241	movies	en	EL ANGEL	EL ÁNGEL
+movie_242	movies	en	ON PROBATION	TIEMPO DE VALIENTES
+movie_243	movies	en	THESIS ON A HOMICIDE	TESIS SOBRE UN HOMICIDIO
+movie_244	movies	en	AMORES PERROS	
+movie_245	movies	en	Y TU MAMÁ TAMBIÉN	
+movie_246	movies	en	ROMA	
+movie_247	movies	en	CITY OF GOD	CIUDAD DE DIOS
+movie_248	movies	en	ALL ABOUT MY MOTHER	TODO SOBRE MI MADRE
+movie_249	movies	en	THE SEA INSIDE	MAR ADENTRO
+movie_250	movies	en	THE ORPHANAGE	EL ORFANATO
