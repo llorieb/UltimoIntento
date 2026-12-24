@@ -2,7 +2,7 @@
 <resources>
     <style name="Theme.UltimoIntento.Starting" parent="Theme.UltimoIntento">
         <item name="android:windowSplashScreenBackground">@color/surface_game</item>
-        <item name="android:windowSplashScreenAnimatedIcon">@drawable/splash_person</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@mipmap/ic_launcher</item>
         <item name="android:windowSplashScreenAnimationDuration">0</item>
         <item name="android:windowLightStatusBar">true</item>
         <item name="android:navigationBarColor">@color/surface_game</item>

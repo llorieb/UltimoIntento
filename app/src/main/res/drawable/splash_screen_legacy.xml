@@ -6,5 +6,5 @@
         android:width="144dp"
         android:height="144dp"
         android:gravity="center"
-        android:drawable="@drawable/splash_person" />
+        android:drawable="@mipmap/ic_launcher_round" />
 </layer-list>
