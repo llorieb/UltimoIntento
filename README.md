@@ -1,4 +1,4 @@
-# Último Intento / Last Guess 1.0.1
+# Último Intento / Last Guess 1.0.2
 
 ![Último Intento](docs/assets/personaje_inicio.png)
 

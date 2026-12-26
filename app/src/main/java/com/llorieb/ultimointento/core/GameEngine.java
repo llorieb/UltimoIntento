@@ -120,6 +120,33 @@ public final class GameEngine {
         return GuessResult.LOST;
     }
 
+    public String guessedLetters() {
+        StringBuilder letters = new StringBuilder();
+        for (char c : guessedLetters) letters.append(c);
+        return letters.toString();
+    }
+
+    public boolean containsLetter(char letter) {
+        char normalized = normalizeLetter(letter);
+        for (char c : secretWord.toCharArray()) {
+            if (Character.isLetter(c) && normalizeLetter(c) == normalized) return true;
+        }
+        return false;
+    }
+
+    // Rebuild the board directly: replaying guesses in set order can end a round early.
+    public void restore(String word, List<String> aliases, String letters, int errors,
+                        boolean active, boolean revealed) {
+        start(word, aliases);
+        for (char c : letters.toCharArray()) guessedLetters.add(normalizeLetter(c));
+        for (int i = 0; i < secretWord.length(); i++) {
+            char c = secretWord.charAt(i);
+            if (revealed || hasGuessed(c)) visibleCharacters[i] = c;
+        }
+        mistakes = errors;
+        running = active;
+    }
+
     public void stop() {
         running = false;
     }

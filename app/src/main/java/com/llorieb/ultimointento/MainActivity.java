@@ -234,7 +234,10 @@ public class MainActivity extends AppCompatActivity {
         setupActions();
         loadCorpus();
         updatePreferenceLabels();
+        guessOverlayInput.setSaveEnabled(false);
         setInitialState();
+        tabletMode = getResources().getConfiguration().screenWidthDp >= TABLET_VIEWPORT_DP;
+        if (savedInstanceState != null) restoreSession(savedInstanceState.getBundle(SESSION));
         requestAdaptiveVerticalLayout();
 
         // Re-evaluate the responsive mode when the usable game viewport changes
@@ -259,6 +262,124 @@ public class MainActivity extends AppCompatActivity {
         });
 
         setupBackNavigation();
+    }
+
+    // Only store logical state. Views and drawables belong to the new configuration.
+    private static final String SESSION = "ultimo.round.v1";
+    private ResultType roundResult;
+    private int openCard;
+    private Bundle pendingCard;
+    private long remainingMs;
+    private long deadlineMs;
+    private boolean resumed;
+
+    @Override
+    protected void onSaveInstanceState(Bundle out) {
+        Bundle state = new Bundle();
+        state.putString("previous", lastWordId);
+        if (currentWord != null) {
+            state.putString("word", currentWord.getText());
+            state.putString("category", currentWord.getCategory());
+            state.putString("locale", currentWord.getLocale());
+            state.putStringArrayList("aliases", new java.util.ArrayList<>(currentWord.getAliases()));
+            state.putString("letters", engine.guessedLetters());
+            state.putInt("mistakes", engine.getMistakes());
+            state.putBoolean("running", engine.isRunning());
+            state.putInt("duration", gameDuration);
+            state.putLong("ms", timeLeftMs());
+            if (roundResult != null) {
+                state.putString("result", roundResult.name());
+                state.putBoolean("resultOpen", resultOverlay.getVisibility() == View.VISIBLE);
+            }
+            if (guessOverlayVisible) {
+                state.putString("draft", String.valueOf(guessOverlayInput.getText()));
+                state.putInt("cursor", guessOverlayInput.getSelectionStart());
+            }
+        }
+        if (pendingCard != null) {
+            state.putBundle("card", pendingCard);
+        } else if (openCard != 0 && activeOverlayCard != null) {
+            Bundle card = new Bundle();
+            card.putInt("layout", openCard);
+            if (openCard == R.layout.overlay_preferences) {
+                card.putString("category", categoryFromCheckedId(checked(R.id.categoryGroup)));
+                card.putInt("time", timeFromCheckedId(checked(R.id.timeGroup)));
+                card.putString("language", languageFromCheckedId(checked(R.id.languageGroup)));
+            }
+            state.putBundle("card", card);
+        }
+        out.putBundle(SESSION, state);
+        super.onSaveInstanceState(out);
+    }
+
+    private int checked(int id) {
+        RadioGroup group = activeOverlayCard.findViewById(id);
+        return group.getCheckedRadioButtonId();
+    }
+
+    private void restoreSession(Bundle state) {
+        if (state == null) return;
+        lastWordId = state.getString("previous");
+        pendingCard = state.getBundle("card");
+        if (state.containsKey("word")) {
+            currentWord = new WordEntry(lastWordId, state.getString("category"),
+                    state.getString("locale"), state.getString("word"),
+                    state.getStringArrayList("aliases"));
+            roundResult = state.containsKey("result")
+                    ? ResultType.valueOf(state.getString("result")) : null;
+            wordRevealed = roundResult != null;
+            engine.restore(currentWord.getText(), currentWord.getAliases(),
+                    state.getString("letters", ""), state.getInt("mistakes"),
+                    state.getBoolean("running"), wordRevealed);
+            gameDuration = state.getInt("duration");
+            remainingMs = state.getLong("ms");
+            remainingSeconds = (int) ((remainingMs + 999L) / 1000L);
+            timeValue.setText(String.valueOf(remainingSeconds));
+            updateClock();
+            readyMessage.setVisibility(View.GONE);
+            wordViewport.setVisibility(View.VISIBLE);
+            if (!engine.isRunning() && !wordRevealed) categoryLabel.setText(R.string.game_stopped);
+            renderWord(wordRevealed);
+            showRoundCharacter();
+            updateGameControls(engine.isRunning());
+            for (Map.Entry<Character, MaterialButton> key : keyboardButtons.entrySet()) {
+                char letter = key.getKey();
+                if (!engine.hasGuessed(letter)) continue;
+                if (engine.containsLetter(letter)) styleKeyCorrect(key.getValue());
+                else styleKeyWrong(key.getValue());
+            }
+            setKeyboardEnabled(engine.isRunning());
+            // Repaint without triggering finishGame(), sounds or another draw.
+            if (roundResult != null && state.getBoolean("resultOpen")) showResultOverlay(roundResult);
+            if (engine.isRunning() && state.containsKey("draft")) {
+                showGuessOverlay();
+                String draft = state.getString("draft", "");
+                guessOverlayInput.setText(draft);
+                guessOverlayInput.setSelection(Math.max(0, Math.min(state.getInt("cursor"), draft.length())));
+            }
+            lifecyclePaused = engine.isRunning() && !guessOverlayVisible && pendingCard == null;
+        }
+        // Preferences choose the column count using the measured viewport.
+        if (pendingCard != null) gameScroll.post(this::restoreCard);
+    }
+
+    private void restoreCard() {
+        if (isDestroyed() || isFinishing() || pendingCard == null) return;
+        Bundle card = pendingCard;
+        pendingCard = null;
+        int layout = card.getInt("layout");
+        if (layout == R.layout.overlay_preferences) {
+            showPreferencesOverlay();
+            if (activeOverlayCard != null) {
+                checkCategoryRadio(activeOverlayCard, card.getString("category", selectedCategory));
+                checkTimeRadio(activeOverlayCard, card.getInt("time", selectedTime));
+                checkLanguageRadio(activeOverlayCard, card.getString("language", LANGUAGE_AUTO));
+            }
+        } else if (layout == R.layout.overlay_help) showHelpOverlay();
+        else if (layout == R.layout.overlay_about) showAboutOverlay();
+        else if (layout == R.layout.overlay_privacy) showPrivacyOverlay();
+        else if (layout == R.layout.overlay_exit) showExitOverlay();
+        overlayPaused = engine.isRunning() && !guessOverlayVisible;
     }
 
     private void bindViews() {
@@ -461,12 +582,14 @@ public class MainActivity extends AppCompatActivity {
             return;
         }
 
+        roundResult = null;
         lastWordId = currentWord.getId();
         wordRevealed = false;
         wordViewport.scrollTo(0, 0);
         engine.start(currentWord.getText(), currentWord.getAliases());
         gameDuration = selectedTime;
         remainingSeconds = gameDuration;
+        remainingMs = gameDuration * 1000L;
         lifecyclePaused = false;
 
         hideGuessOverlay(false);
@@ -482,7 +605,7 @@ public class MainActivity extends AppCompatActivity {
         renderWord(false);
         updateGameControls(true);
         requestAdaptiveVerticalLayout();
-        startTimer(remainingSeconds);
+        startTimer();
     }
 
     private void stopGame() {
@@ -562,6 +685,7 @@ public class MainActivity extends AppCompatActivity {
                 .start();
 
         guessOverlayInput.postDelayed(() -> {
+            if (!guessOverlayVisible || isDestroyed()) return;
             guessOverlayInput.requestFocus();
             InputMethodManager keyboard =
                     (InputMethodManager) getSystemService(Context.INPUT_METHOD_SERVICE);
@@ -624,8 +748,8 @@ public class MainActivity extends AppCompatActivity {
         guessOverlay.setVisibility(View.GONE);
 
         if (resumeTimer && wasVisible && guessPausedTimer
-                && engine.isRunning() && remainingSeconds > 0) {
-            startTimer(remainingSeconds);
+                && engine.isRunning()) {
+            startTimer();
         }
         guessPausedTimer = false;
     }
@@ -637,12 +761,8 @@ public class MainActivity extends AppCompatActivity {
         engine.revealAll();
         wordRevealed = true;
         renderWord(true);
-        if (type == ResultType.VICTORY) {
-            characterImage.setImageResource(R.drawable.personaje_victoria);
-            attemptsView.showVictory();
-        } else {
-            showCharacter(engine.getMistakes());
-        }
+        roundResult = type;
+        showRoundCharacter();
         updateGameControls(false);
         setKeyboardEnabled(false);
         requestAdaptiveVerticalLayout();
@@ -650,6 +770,15 @@ public class MainActivity extends AppCompatActivity {
         int sound = type == ResultType.VICTORY ? soundVictory : soundDefeat;
         playSound(sound, type == ResultType.VICTORY ? 0.86f : 0.88f);
         showResultOverlay(type);
+    }
+
+    private void showRoundCharacter() {
+        if (roundResult == ResultType.VICTORY) {
+            characterImage.setImageResource(R.drawable.personaje_victoria);
+            attemptsView.showVictory();
+        } else {
+            showCharacter(engine.getMistakes());
+        }
     }
 
     private void showResultOverlay(ResultType type) {
@@ -733,6 +862,8 @@ public class MainActivity extends AppCompatActivity {
         if (!engine.isRunning()) {
             return;
         }
+        cancelTimer();
+        remainingMs = 0;
         remainingSeconds = 0;
         timeValue.setText("0");
         clockImage.setImageResource(CLOCK_IMAGES[CLOCK_IMAGES.length - 1]);
@@ -740,18 +871,30 @@ public class MainActivity extends AppCompatActivity {
         finishGame(ResultType.TIMEOUT);
     }
 
-    private void startTimer(int seconds) {
+    private long timeLeftMs() {
+        return countDownTimer == null ? remainingMs
+                : Math.max(0L, deadlineMs - android.os.SystemClock.elapsedRealtime());
+    }
+
+    private void startTimer() {
         cancelTimer();
-        if (!engine.isRunning() || seconds <= 0) {
+        if (!engine.isRunning()) return;
+        if (!resumed) {
+            lifecyclePaused = true;
             return;
         }
-
-        remainingSeconds = seconds;
-        countDownTimer = new CountDownTimer(seconds * 1000L, 1000L) {
+        lifecyclePaused = false;
+        if (remainingMs <= 0) {
+            timeoutGame();
+            return;
+        }
+        deadlineMs = android.os.SystemClock.elapsedRealtime() + remainingMs;
+        countDownTimer = new CountDownTimer(remainingMs, 100L) {
             @Override
             public void onTick(long millisUntilFinished) {
-                int secondsLeft = (int) Math.ceil(millisUntilFinished / 1000.0);
-                remainingSeconds = Math.min(gameDuration, Math.max(0, secondsLeft));
+                int secondsLeft = (int) ((millisUntilFinished + 999L) / 1000L);
+                if (secondsLeft == remainingSeconds) return;
+                remainingSeconds = secondsLeft;
                 timeValue.setText(String.valueOf(remainingSeconds));
                 updateClock();
             }
@@ -765,6 +908,7 @@ public class MainActivity extends AppCompatActivity {
 
     private void cancelTimer() {
         if (countDownTimer != null) {
+            remainingMs = timeLeftMs();
             countDownTimer.cancel();
             countDownTimer = null;
         }
@@ -1402,6 +1546,7 @@ public class MainActivity extends AppCompatActivity {
 
             gameDuration = selectedTime;
             remainingSeconds = selectedTime;
+            remainingMs = selectedTime * 1000L;
 
             updatePreferenceLabels();
             clockImage.setImageResource(CLOCK_IMAGES[0]);
@@ -1431,13 +1576,14 @@ public class MainActivity extends AppCompatActivity {
         TextView version = card.findViewById(R.id.aboutVersion);
         version.setText(getString(R.string.about_version, getVersionName()));
 
-        card.findViewById(R.id.privacyPolicyButton).setOnClickListener(v -> {
-            View privacy = displayOverlayCard(R.layout.overlay_privacy, 420, 650);
-            privacy.findViewById(R.id.closePrivacyButton).setOnClickListener(close -> hideOverlay());
-        });
-
+        card.findViewById(R.id.privacyPolicyButton).setOnClickListener(v -> showPrivacyOverlay());
         card.findViewById(R.id.closeAboutButton)
                 .setOnClickListener(v -> hideOverlay());
+    }
+
+    private void showPrivacyOverlay() {
+        View privacy = displayOverlayCard(R.layout.overlay_privacy, 420, 650);
+        privacy.findViewById(R.id.closePrivacyButton).setOnClickListener(v -> hideOverlay());
     }
 
     private void showExitOverlay() {
@@ -1570,6 +1716,7 @@ public class MainActivity extends AppCompatActivity {
         overlayHost.removeAllViews();
         overlayHost.addView(card, params);
         activeOverlayCard = card;
+        openCard = layoutRes;
 
         overlayHost.setVisibility(View.VISIBLE);
         overlayHost.bringToFront();
@@ -1598,6 +1745,7 @@ public class MainActivity extends AppCompatActivity {
             return;
         }
 
+        openCard = 0;
         View card = activeOverlayCard;
         if (card != null) {
             card.animate()
@@ -1628,9 +1776,9 @@ public class MainActivity extends AppCompatActivity {
     }
 
     private void resumeAfterOverlay() {
-        if (overlayPaused && engine.isRunning() && remainingSeconds > 0) {
+        if (overlayPaused && engine.isRunning()) {
             overlayPaused = false;
-            startTimer(remainingSeconds);
+            startTimer();
         } else {
             overlayPaused = false;
         }
@@ -1642,7 +1790,7 @@ public class MainActivity extends AppCompatActivity {
                     .getPackageInfo(getPackageName(), 0)
                     .versionName;
         } catch (Exception ignored) {
-            return "1.0.1";
+            return "1.0.2";
         }
     }
 
@@ -2322,6 +2470,7 @@ public class MainActivity extends AppCompatActivity {
 
     @Override
     protected void onPause() {
+        resumed = false;
         super.onPause();
         if (engine.isRunning() && countDownTimer != null) {
             cancelTimer();
@@ -2332,12 +2481,12 @@ public class MainActivity extends AppCompatActivity {
     @Override
     protected void onResume() {
         super.onResume();
+        resumed = true;
         if (lifecyclePaused && engine.isRunning()
                 && !guessOverlayVisible
-                && (overlayHost == null || overlayHost.getVisibility() != View.VISIBLE)
-                && remainingSeconds > 0) {
+                && (overlayHost == null || overlayHost.getVisibility() != View.VISIBLE)) {
             lifecyclePaused = false;
-            startTimer(remainingSeconds);
+            startTimer();
         }
     }
 
@@ -2346,6 +2495,7 @@ public class MainActivity extends AppCompatActivity {
         cancelTimer();
         hideGuessOverlay(false);
         handler.removeCallbacksAndMessages(null);
+        overlayPaused = false;
         if (overlayHost != null) {
             overlayHost.removeAllViews();
         }
